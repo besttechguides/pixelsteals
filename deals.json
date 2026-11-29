@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:17Z",
+ "updated": "2026-11-29T17:12Z",
  "epic": [
   {
    "title": "Firestone \u2013 Idle Clicker Online RPG",
@@ -136,6 +136,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
   },
   {
+   "title": "Aces and Adventures",
+   "store": "GameBillet",
+   "sale": "1.45",
+   "normal": "19.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
+  },
+  {
    "title": "Sid Meier's Civilization V",
    "store": "WinGameStore",
    "sale": "1.99",
@@ -179,15 +188,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=79CFBAHVgXha%2FtaddqiaHhxlXvoGRcROj%2BVhgH1E%2FoI%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/capsule_231x87.jpg?t=1743078622"
-  },
-  {
-   "title": "Aces and Adventures",
-   "store": "GameBillet",
-   "sale": "1.45",
-   "normal": "19.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
   },
   {
    "title": "Full Metal Furies",
@@ -244,6 +244,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
+   "title": "The Holy Gosh Darn",
+   "store": "GameBillet",
+   "sale": "2.95",
+   "normal": "19.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=pAfqTQTgW4JQm9pqTpHAKz1rBq2EEX15RRdPEOdaDt0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466230/4ae8a46457c355cd85a58eb1346cd67c6e8538e8/capsule_231x87.jpg?t=1747993448"
+  },
+  {
    "title": "Hitman 2: Silent Assassin",
    "store": "GOG",
    "sale": "0.89",
@@ -251,6 +260,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=02BngC2eerCKDu6td3LDoognymPLwY5pWbigLzanh5I%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6850/capsule_231x87.jpg?t=1732293077"
+  },
+  {
+   "title": "Trolley Problem, Inc.",
+   "store": "GameBillet",
+   "sale": "0.85",
+   "normal": "10.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=eaitPD6vuBxY1meJcXdTLoEnHYLE8NyUte59g0A%2F8WU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1582680/capsule_231x87.jpg?t=1772556733"
   },
   {
    "title": "Unity of Command II",
@@ -280,15 +298,6 @@
    "img": "https://sttc.gamersgate.com/images/product/borderlands-2-tiny-tinas-assault-on-dragon-keep/cover-180-a3c0f4.jpg"
   },
   {
-   "title": "WRC 9 FIA World Rally Championship",
-   "store": "GreenManGaming",
-   "sale": "4.00",
-   "normal": "39.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
-  },
-  {
    "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
    "store": "Steam",
    "sale": "2.99",
@@ -314,15 +323,6 @@
    "savings": 92,
    "url": "https://www.cheapshark.com/redirect?dealID=gp5D%2B6fuDZv3%2BuTyGi0DtMIwlNiMlcsK519E%2Bpa7DEA%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992"
-  },
-  {
-   "title": "Lacuna  A Sci-Fi Noir Adventure",
-   "store": "GOG",
-   "sale": "1.59",
-   "normal": "15.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=w5%2Fj0I5ToPSnuQErvQ7GznyqiXeL9n4TpaObgAGl6Fg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364100/2f141b70398ce62fb98c1d849a56a05267f917a7/capsule_231x87.jpg?t=1794218067"
   }
  ]
 }
