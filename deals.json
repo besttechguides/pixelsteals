@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:12Z",
+ "updated": "2026-11-29T08:17Z",
  "epic": [
   {
    "title": "Firestone \u2013 Idle Clicker Online RPG",
@@ -172,6 +172,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
   },
   {
+   "title": "Rogue Legacy",
+   "store": "Steam",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=79CFBAHVgXha%2FtaddqiaHhxlXvoGRcROj%2BVhgH1E%2FoI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/capsule_231x87.jpg?t=1743078622"
+  },
+  {
    "title": "Aces and Adventures",
    "store": "GameBillet",
    "sale": "1.45",
@@ -179,6 +188,15 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
+  },
+  {
+   "title": "Full Metal Furies",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=9aJ9UjjMnXoHtJv0mJo4jE2nw8YSK%2BaievwDOenqlyE%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/416600/capsule_231x87.jpg?t=1689347261"
   },
   {
    "title": "Borderlands 2",
@@ -262,6 +280,15 @@
    "img": "https://sttc.gamersgate.com/images/product/borderlands-2-tiny-tinas-assault-on-dragon-keep/cover-180-a3c0f4.jpg"
   },
   {
+   "title": "WRC 9 FIA World Rally Championship",
+   "store": "GreenManGaming",
+   "sale": "4.00",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
+  },
+  {
    "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
    "store": "Steam",
    "sale": "2.99",
@@ -296,33 +323,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=w5%2Fj0I5ToPSnuQErvQ7GznyqiXeL9n4TpaObgAGl6Fg%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364100/2f141b70398ce62fb98c1d849a56a05267f917a7/capsule_231x87.jpg?t=1794218067"
-  },
-  {
-   "title": "Sid Meier's Civilization V: Gods and Kings",
-   "store": "WinGameStore",
-   "sale": "1.49",
-   "normal": "29.99",
-   "savings": 95,
-   "url": "https://www.cheapshark.com/redirect?dealID=1AsLXklXee9lvXme7pDbdLloVf4ILsgSk5M2lzWKBkM%3D",
-   "img": "https://sttc.gamersgate.com/images/product/sid-meiers-civilization-v-gods-kings/cover-180-818916.jpg"
-  },
-  {
-   "title": "Europa Universalis IV",
-   "store": "GOG",
-   "sale": "4.99",
-   "normal": "49.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=3gu4QvPox5%2FrD5BJuqxNCH5ffFwcMJKwJzUjtFXbTDg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236850/f4e714d0f5a6be6b76e4b7cfddd692ccc689884a/capsule_231x87.jpg?t=1790873960"
-  },
-  {
-   "title": "The Witcher: Enhanced Edition Director's Cut",
-   "store": "Steam",
-   "sale": "1.49",
-   "normal": "9.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=XvdAVEU9b7gYQqsNjJB6TCQtxN8qpubzIpJWMLvEVsQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20900/capsule_231x87.jpg?t=1749200362"
   }
  ]
 }
