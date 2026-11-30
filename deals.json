@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:17Z",
+ "updated": "2026-11-30T21:41Z",
  "epic": [
   {
    "title": "Firestone \u2013 Idle Clicker Online RPG",
@@ -22,20 +22,6 @@
   }
  ],
  "free_other": [
-  {
-   "title": "Dead Age 2",
-   "store": "GOG",
-   "url": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
-   "ends": "2026-11-30T14:40:09Z"
-  },
-  {
-   "title": "Boots Quest DX",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/64cd77c7ac5fe.jpg",
-   "ends": "2026-11-30T23:59:59Z"
-  },
   {
    "title": "OUTBREAK BREAKER",
    "store": "itch.io",
@@ -105,6 +91,20 @@
    "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
    "ends": null
+  },
+  {
+   "title": "Battle Ram",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
+   "ends": null
+  },
+  {
+   "title": "Leaper",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
+   "ends": null
   }
  ],
  "deals": [
@@ -125,6 +125,33 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=722MMT3nb71TKpZB4FJNgn4SRd6XWhEVmPvrM6H%2F5hU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3900/capsule_231x87.jpg?t=1724341287"
+  },
+  {
+   "title": "Sid Meiers Civilization VI",
+   "store": "AllYouPlay",
+   "sale": "5.30",
+   "normal": "59.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=9x5kZ1x2dzKakkFRPO4hiQb2cKXgER%2B1YhQ9tmiODpo%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/capsule_231x87.jpg?t=1792718069"
+  },
+  {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "AllYouPlay",
+   "sale": "9.19",
+   "normal": "39.99",
+   "savings": 77,
+   "url": "https://www.cheapshark.com/redirect?dealID=msU3DH1X1WaGt%2Bv2VAemVlcyOHFNsgOCRH6b5D0xJFU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
+   "title": "Mortal Kombat 11 Ultimate",
+   "store": "IndieGala",
+   "sale": "7.49",
+   "normal": "59.99",
+   "savings": 88,
+   "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
   },
   {
    "title": "Deus Ex: Human Revolution - Director's Cut",
@@ -163,6 +190,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/capsule_231x87.jpg?t=1724341158"
   },
   {
+   "title": "Joe Danger 2: The Movie",
+   "store": "GameBillet",
+   "sale": "1.15",
+   "normal": "14.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=V5ZXzLwey%2F7XsvJF%2Bj6W6p2u06my42zmVrgE6RKFPAM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
+  },
+  {
    "title": "Sid Meiers Civilization VI",
    "store": "WinGameStore",
    "sale": "2.29",
@@ -190,6 +226,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
   },
   {
+   "title": "Mortal Kombat 11 Ultimate",
+   "store": "AllYouPlay",
+   "sale": "9.00",
+   "normal": "59.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=Tp63fvlSKdwl9SwjApEsMs48VlSXVJTLHjvNHJZkW5Y%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
+  },
+  {
    "title": "Divinity: Original Sin - Enhanced Edition",
    "store": "Steam",
    "sale": "3.99",
@@ -197,6 +242,42 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
+  },
+  {
+   "title": "The Last Campfire",
+   "store": "GameBillet",
+   "sale": "1.17",
+   "normal": "14.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=83lhkJxUABI%2Fnt9%2B9TrafmdKfGQ0VNWE%2Fo2CHS%2BKLSs%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727"
+  },
+  {
+   "title": "Joe Danger 2: The Movie",
+   "store": "IndieGala",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=ih6ZMi6QQVMOj5%2F4dcy7eocX2YRbdpQONEKY7%2BUGCmY%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
+  },
+  {
+   "title": "Deus Ex: Mankind Divided",
+   "store": "AllYouPlay",
+   "sale": "3.00",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=YnzzRNdMxWksS9t8trEPJBGWoZ690In%2BjlYsRXbekd4%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/96fc2a82c1820c77aae26304c62388841c2a93be/capsule_231x87.jpg?t=1780670420"
+  },
+  {
+   "title": "Mortal Kombat11",
+   "store": "IndieGala",
+   "sale": "4.18",
+   "normal": "49.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=G26ShAIvNBq%2BUCdhlaYY%2BC427DSJ1NZKv0dOB5EC5kQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/capsule_231x87.jpg?t=1780429525"
   },
   {
    "title": "Joe Danger 2: The Movie",
@@ -208,6 +289,33 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
   },
   {
+   "title": "Hogwarts Legacy",
+   "store": "IndieGala",
+   "sale": "5.29",
+   "normal": "59.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=qh25ZsRGkdxwGU75wvdorLwWOw%2BxiN%2FmUUcQMt%2B2TnQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992"
+  },
+  {
+   "title": "Roguebook",
+   "store": "GameBillet",
+   "sale": "1.70",
+   "normal": "24.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=MY%2BZHGhrjbfl%2BDK3UeuQs9Hypb1jXr2tkdZDreuaZ%2FI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/capsule_231x87.jpg?t=1778174412"
+  },
+  {
+   "title": "WRC 9 FIA World Rally Championship",
+   "store": "GameBillet",
+   "sale": "2.42",
+   "normal": "29.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=Bghji4IUrLFfgdlF%2Fi3sPqtDQfKdjpglbXDsk65kgug%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
+  },
+  {
    "title": "SteamWorld Heist",
    "store": "Steam",
    "sale": "1.49",
@@ -215,114 +323,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=7v8eMWiU1mHorPOUtLlAi91DMIWhCoquw7wSDBg%2FzkI%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322190/capsule_231x87.jpg?t=1726132166"
-  },
-  {
-   "title": "Rogue Legacy",
-   "store": "Steam",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=79CFBAHVgXha%2FtaddqiaHhxlXvoGRcROj%2BVhgH1E%2FoI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/capsule_231x87.jpg?t=1743078622"
-  },
-  {
-   "title": "Full Metal Furies",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=9aJ9UjjMnXoHtJv0mJo4jE2nw8YSK%2BaievwDOenqlyE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/416600/capsule_231x87.jpg?t=1689347261"
-  },
-  {
-   "title": "Borderlands 2",
-   "store": "WinGameStore",
-   "sale": "1.89",
-   "normal": "19.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=%2F%2BAE6cH6NTYWBu0J7b5KaG1seT0IN9hqLBjdEFxq1Cs%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/capsule_231x87.jpg?t=1795638461"
-  },
-  {
-   "title": "Sid Meier's Civilization V: Brave New World",
-   "store": "WinGameStore",
-   "sale": "1.49",
-   "normal": "29.99",
-   "savings": 95,
-   "url": "https://www.cheapshark.com/redirect?dealID=bd7qFDg8t6JMVrLvvGCdEPQEiNW8r37QPENnNs7ZQTg%3D",
-   "img": "https://sttc.gamersgate.com/images/product/sid-meiers-civilization-v-brave-new-world/cover-180-c265c2.jpg"
-  },
-  {
-   "title": "The Last Campfire",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=zDQPkXVddeOg8zloTVckTrAoOynDatGfcum504jbIrk%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727"
-  },
-  {
-   "title": "Hogwarts Legacy",
-   "store": "GamersGate",
-   "sale": "6.00",
-   "normal": "59.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=KBgHEP3ZYW%2FJx0Hbo0Q%2B355ugND5EIlyu%2BsR3KcD3h4%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992"
-  },
-  {
-   "title": "Mortal Kombat11",
-   "store": "GamersGate",
-   "sale": "5.00",
-   "normal": "49.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=QVa6fsPHIH6S7980jAhPzTPIqc2r%2FYRqV1A5bqapxuo%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976310/capsule_231x87.jpg?t=1780429525"
-  },
-  {
-   "title": "Beyond: Two Souls",
-   "store": "GameBillet",
-   "sale": "1.66",
-   "normal": "19.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=u2h8o9JLuY30KPZWQep6Ok5UBHjScGRsbgEbj%2FUjIz4%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/capsule_231x87.jpg?t=1667468566"
-  },
-  {
-   "title": "WRC 9 FIA World Rally Championship",
-   "store": "GreenManGaming",
-   "sale": "4.00",
-   "normal": "39.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
-  },
-  {
-   "title": "The Witcher 3: Wild Hunt  Remastered",
-   "store": "Steam",
-   "sale": "19.99",
-   "normal": "49.99",
-   "savings": 60,
-   "url": "https://www.cheapshark.com/redirect?dealID=euqnWBWrNuYJRZcmBvRsrfFRGIoPWUgNODLCgSA%2BDTY%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/18d06e8c33631b92a9727ac73cce3f4d81168ce8/capsule_231x87.jpg?t=1793900434"
-  },
-  {
-   "title": "Disco Elysium - The Final Cut",
-   "store": "Steam",
-   "sale": "9.99",
-   "normal": "39.99",
-   "savings": 75,
-   "url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
-  },
-  {
-   "title": "The Holy Gosh Darn",
-   "store": "GameBillet",
-   "sale": "2.95",
-   "normal": "19.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=pAfqTQTgW4JQm9pqTpHAKz1rBq2EEX15RRdPEOdaDt0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466230/4ae8a46457c355cd85a58eb1346cd67c6e8538e8/capsule_231x87.jpg?t=1747993448"
   }
  ]
 }
