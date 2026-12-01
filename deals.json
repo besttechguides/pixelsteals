@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:41Z",
+ "updated": "2026-12-01T08:17Z",
  "epic": [
   {
    "title": "Firestone \u2013 Idle Clicker Online RPG",
@@ -118,6 +118,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1607680/f5df5f261dc7c5c58bda1f1c3709fefa80d78466/capsule_231x87.jpg?t=1773071421"
   },
   {
+   "title": "Thank You Bus Driver",
+   "store": "Steam",
+   "sale": "1.24",
+   "normal": "4.99",
+   "savings": 75,
+   "url": "https://www.cheapshark.com/redirect?dealID=G3v3H8Ae5x8zBVk%2FEXdBjwUbE6yYMZfc0XPElzkFG%2FI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5067360/6719b5ac6e0ce731d2ec37528fccd61d943c8a26/capsule_231x87.jpg?t=1793061120"
+  },
+  {
    "title": "Sid Meier's Civilization IV",
    "store": "WinGameStore",
    "sale": "1.39",
@@ -129,20 +138,11 @@
   {
    "title": "Sid Meiers Civilization VI",
    "store": "AllYouPlay",
-   "sale": "5.30",
+   "sale": "6.00",
    "normal": "59.99",
-   "savings": 91,
+   "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=9x5kZ1x2dzKakkFRPO4hiQb2cKXgER%2B1YhQ9tmiODpo%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/capsule_231x87.jpg?t=1792718069"
-  },
-  {
-   "title": "Disco Elysium - The Final Cut",
-   "store": "AllYouPlay",
-   "sale": "9.19",
-   "normal": "39.99",
-   "savings": 77,
-   "url": "https://www.cheapshark.com/redirect?dealID=msU3DH1X1WaGt%2Bv2VAemVlcyOHFNsgOCRH6b5D0xJFU%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
    "title": "Mortal Kombat 11 Ultimate",
@@ -152,6 +152,15 @@
    "savings": 88,
    "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
+  },
+  {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "AllYouPlay",
+   "sale": "10.00",
+   "normal": "39.99",
+   "savings": 75,
+   "url": "https://www.cheapshark.com/redirect?dealID=msU3DH1X1WaGt%2Bv2VAemVlcyOHFNsgOCRH6b5D0xJFU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
    "title": "Deus Ex: Human Revolution - Director's Cut",
@@ -235,15 +244,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
   },
   {
-   "title": "Divinity: Original Sin - Enhanced Edition",
-   "store": "Steam",
-   "sale": "3.99",
-   "normal": "39.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
-  },
-  {
    "title": "The Last Campfire",
    "store": "GameBillet",
    "sale": "1.17",
@@ -251,6 +251,15 @@
    "savings": 92,
    "url": "https://www.cheapshark.com/redirect?dealID=83lhkJxUABI%2Fnt9%2B9TrafmdKfGQ0VNWE%2Fo2CHS%2BKLSs%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727"
+  },
+  {
+   "title": "2064: Read Only Memories",
+   "store": "Steam",
+   "sale": "0.99",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=QaiTeKbuVG9SfDpu1wOPE%2BLS8jCQkoF8Q%2FP8bbbRdWo%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330820/capsule_231x87.jpg?t=1779486023"
   },
   {
    "title": "Joe Danger 2: The Movie",
@@ -314,15 +323,6 @@
    "savings": 92,
    "url": "https://www.cheapshark.com/redirect?dealID=Bghji4IUrLFfgdlF%2Fi3sPqtDQfKdjpglbXDsk65kgug%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
-  },
-  {
-   "title": "SteamWorld Heist",
-   "store": "Steam",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=7v8eMWiU1mHorPOUtLlAi91DMIWhCoquw7wSDBg%2FzkI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322190/capsule_231x87.jpg?t=1726132166"
   }
  ]
 }
