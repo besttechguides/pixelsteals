@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:17Z",
+ "updated": "2026-12-03T10:43Z",
  "epic": [
   {
    "title": "Firestone \u2013 Idle Clicker Online RPG",
@@ -118,6 +118,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1607680/f5df5f261dc7c5c58bda1f1c3709fefa80d78466/capsule_231x87.jpg?t=1773071421"
   },
   {
+   "title": "Valfaris",
+   "store": "GOG",
+   "sale": "2.49",
+   "normal": "24.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=hesZl0YEEz4TlFRvpAlgjG94Q0F9wWmMGOSmDFpddPU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818"
+  },
+  {
    "title": "Shadow Tactics: Blades of the Shogun",
    "store": "GameBillet",
    "sale": "2.95",
@@ -161,6 +170,15 @@
    "savings": 89,
    "url": "https://www.cheapshark.com/redirect?dealID=3zucYvHbJS202YS97ITT1PU%2BA%2Fl2RdF52OChuSszomU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8000/capsule_231x87.jpg?t=1729009457"
+  },
+  {
+   "title": "Bzzzt",
+   "store": "GOG",
+   "sale": "2.39",
+   "normal": "11.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=6JidOMaw%2FklAv8pRhLhawC7HYEqwSKid5MuyD7k5Rn0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293170/cc5bb40fb30abc202f00500a972470af63df6937/capsule_231x87.jpg?t=1750557220"
   },
   {
    "title": "Atari 50: The Anniversary Celebration",
@@ -305,24 +323,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=Rq7CilO8xwyqqHx0Wl9p%2F8G9YkP9NHgVXuMobgNNKP8%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2228030/capsule_231x87.jpg?t=1717679134"
-  },
-  {
-   "title": "Deponia Doomsday",
-   "store": "GameBillet",
-   "sale": "1.55",
-   "normal": "19.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=SRc43gRI3YkjvxefP7tc7cwPxZaYOi7HgIHjbkvh8ws%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/421050/capsule_231x87.jpg?t=1793896858"
-  },
-  {
-   "title": "Blasphemous",
-   "store": "GOG",
-   "sale": "2.49",
-   "normal": "24.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=tpCXyHvye8XFCv37qAIKVJA1S2nt%2B0CFRmHtZ8Z4PTc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774361/capsule_231x87.jpg?t=1780479368"
   }
  ]
 }
