@@ -1,13 +1,147 @@
 #!/usr/bin/env python3
 """Email today's deals to confirmed contacts via Resend. Env: RESEND_API_KEY, SIGNING_SECRET, WORKER_URL. DRY_RUN=1 to skip sending.
-Optional IDEMPOTENCY_SUFFIX for same-day Resend keys. Variety mode: when Epic free titles match .github/last-epic, lead with free_other/deals instead."""
-import json, os, hmac, hashlib, urllib.request, urllib.parse, html, datetime, sys
+Optional IDEMPOTENCY_SUFFIX for same-day Resend keys. DRY_HTML/DRY_TEXT write render files. NEWS_FEEDS overrides RSS sources (comma-separated url or Name|url).
+Variety mode: when Epic free titles match .github/last-epic, lead with free_other/deals instead."""
+import json, os, hmac, hashlib, urllib.request, urllib.parse, html, datetime, sys, re, xml.etree.ElementTree as ET, concurrent.futures
+from email.utils import parsedate_to_datetime
 KEY=os.environ.get("RESEND_API_KEY"); SECRET=os.environ.get("SIGNING_SECRET",""); WORKER=os.environ.get("WORKER_URL","").rstrip("/")
 DRY=os.environ.get("DRY_RUN")=="1"; FROM="PixelSteals <deals@pixelsteals.com>"; SITE="https://pixelsteals.com/"
 LOADED="https://go.loaded.com/KBLBry"  # Loaded (formerly CDKeys) via Impact
 AMZ_TAG="trustedtrad07-21"; AMAZON="https://www.amazon.co.uk/gp/goldbox?tag="+AMZ_TAG
 LAST_EPIC=".github/last-epic"
 IDEMPOTENCY_SUFFIX=os.environ.get("IDEMPOTENCY_SUFFIX","").strip()
+
+NEWS_FEEDS=[
+    ("PC Gamer","https://www.pcgamer.com/rss/"),
+    ("Eurogamer","https://www.eurogamer.net/feed"),
+    ("Rock Paper Shotgun","https://www.rockpapershotgun.com/feed"),
+    ("VGC","https://www.videogameschronicle.com/feed/"),
+    ("GamesIndustry.biz","https://www.gamesindustry.biz/feed"),
+]
+_TAG=re.compile(r"<[^>]+>",re.S); _WS=re.compile(r"\s+")
+def _local(tag): return tag.rsplit("}",1)[-1]
+def _child(el,name):
+    for c in list(el):
+        if _local(c.tag)==name: return c
+    return None
+def _child_text(el,name):
+    c=_child(el,name)
+    if c is None: return ""
+    return "".join(c.itertext()).strip()
+def _item_link(el):
+    links=[c for c in el if _local(c.tag)=="link"]
+    for c in links:
+        href=(c.get("href") or "").strip()
+        rel=(c.get("rel") or "alternate").lower()
+        if href and rel in ("alternate",""): return href
+    for c in links:
+        t=(c.text or "").strip()
+        if t.startswith("http"): return t
+        href=(c.get("href") or "").strip()
+        if href: return href
+    guid=_child(el,"guid")
+    if guid is not None and (guid.get("isPermaLink","true").lower()!="false"):
+        t=(guid.text or "").strip()
+        if t.startswith("http"): return t
+    return ""
+def _parse_date(s):
+    s=(s or "").strip()
+    if not s: return None
+    try:
+        dt=parsedate_to_datetime(s)
+        if dt.tzinfo is None: dt=dt.replace(tzinfo=datetime.timezone.utc)
+        return dt.astimezone(datetime.timezone.utc)
+    except Exception:
+        pass
+    try:
+        dt=datetime.datetime.fromisoformat(s.replace("Z","+00:00"))
+        if dt.tzinfo is None: dt=dt.replace(tzinfo=datetime.timezone.utc)
+        return dt.astimezone(datetime.timezone.utc)
+    except Exception:
+        return None
+def _clean_text(s):
+    s=_TAG.sub(" ",s or ""); s=html.unescape(s); s=_WS.sub(" ",s).strip()
+    s=re.sub(r"(?i)\s*(Read more|Continue reading)\s*$","",s)
+    return re.sub(r"\s+([.,;:!?])",r"\1",s).strip()
+def _is_guide(it):
+    path=urllib.parse.urlsplit(it["url"]).path.lower()
+    if "/guide/" in path or "/guides/" in path or "/walkthrough" in path: return True
+    t=it["title"].lower()
+    return t.startswith("how to ") or " walkthrough" in t
+def _truncate(s,n=180):
+    if len(s)<=n: return s
+    cut=s[:n-1]
+    if " " in cut: cut=cut.rsplit(" ",1)[0]
+    return cut.rstrip(".,;: ")+"..."
+def _norm_url(u):
+    p=urllib.parse.urlsplit((u or "").strip())
+    path=p.path.rstrip("/") or "/"
+    return urllib.parse.urlunsplit((p.scheme.lower(),p.netloc.lower(),path,"",""))
+def _feeds():
+    raw=os.environ.get("NEWS_FEEDS","").strip()
+    if not raw: return list(NEWS_FEEDS)
+    out=[]
+    for i,part in enumerate(raw.split(",")):
+        part=part.strip()
+        if not part: continue
+        if "|" in part:
+            name,url=part.split("|",1); out.append((name.strip() or f"Source {i+1}",url.strip()))
+        else:
+            out.append((f"Source {i+1}",part))
+    return out
+def _fetch_feed(source,url,cutoff):
+    try:
+        req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PixelSteals/1.0; +https://pixelsteals.com/)","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
+        with urllib.request.urlopen(req,timeout=10) as r: raw=r.read()
+        root=ET.fromstring(raw)
+        entries=[c for c in root.iter() if _local(c.tag) in ("item","entry")]
+        items=[]
+        for el in entries:
+            title=_clean_text(_child_text(el,"title"))
+            link=_item_link(el)
+            if not title or not link: continue
+            pub=None
+            for name in ("pubDate","published","updated","date"):
+                pub=_parse_date(_child_text(el,name))
+                if pub: break
+            if not pub or pub<cutoff: continue
+            desc=_clean_text(_child_text(el,"description") or _child_text(el,"summary") or _child_text(el,"encoded"))
+            if desc.lower().startswith(title.lower()):
+                desc=desc[len(title):].lstrip(" -–—|:.")
+            summary=_truncate(desc) if desc and desc.lower()!=title.lower() else ""
+            items.append({"title":title,"url":link,"summary":summary,"source":source,"published":pub})
+        return items
+    except Exception:
+        return []
+def fetch_gaming_news(limit=5):
+    try:
+        feeds=_feeds()
+        if not feeds: return []
+        cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(hours=24)
+        collected=[]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,len(feeds))) as pool:
+            futs=[pool.submit(_fetch_feed,name,url,cutoff) for name,url in feeds]
+            for fut in futs:
+                try: collected.extend(fut.result())
+                except Exception: pass
+        collected.sort(key=lambda x: (_is_guide(x), -x["published"].timestamp()))
+        seen_u,seen_t,uniq=set(),set(),[]
+        for it in collected:
+            nu=_norm_url(it["url"]); nt=_WS.sub(" ",it["title"]).strip().lower()
+            if not nu or nu in seen_u or nt in seen_t: continue
+            seen_u.add(nu); seen_t.add(nt); uniq.append(it)
+        picked,used=[],set()
+        for it in uniq:
+            if it["source"] in used: continue
+            picked.append(it); used.add(it["source"])
+            if len(picked)>=limit: return picked
+        for it in uniq:
+            if it in picked: continue
+            picked.append(it)
+            if len(picked)>=limit: break
+        return picked
+    except Exception:
+        return []
 def amazon_tag(u):
     p=urllib.parse.urlsplit(u)
     if not p.netloc.endswith("amazon.co.uk"): return u
@@ -46,6 +180,7 @@ def write_last_epic(titles):
         for t in sorted(titles): f.write(t+"\n")
 # Variety when Epic freebies unchanged vs previous successful send
 VARIETY=bool(d.get("epic")) and epic_title_list()==read_last_epic()
+NEWS=fetch_gaming_news()
 def preheader():
     p=[]
     if VARIETY:
@@ -89,6 +224,17 @@ def deals_section():
     for g in deals:
         rows.append(card(f'<tr><td>{img(g.get("img"),g["title"])}</td></tr><tr><td style="padding:14px 18px 4px;{FONT}"><span style="display:inline-block;background:#ff2e63;color:#fff;font-weight:bold;font-size:13px;padding:3px 8px;border-radius:3px">-{g["savings"]}%</span> <a href="{e(g["url"])}" style="color:#fff;text-decoration:none;font-size:19px;line-height:25px;font-weight:bold">{e(g["title"])}</a></td></tr><tr><td style="padding:6px 18px 12px;{FONT};color:#cfcfcf;font-size:15px"><b style="color:{G};font-size:18px">{usd(g["sale"])}</b> <s style="color:#77778a">{usd(g["normal"])}</s> &middot; at {e(g["store"])}</td></tr><tr><td style="padding:0 18px 18px">{btn(g["url"],"Get deal")}</td></tr>'))
     return rows
+def news_section():
+    if not NEWS: return []
+    rows=[head("&#128240; Gaming news")]
+    parts=[]
+    for i,n in enumerate(NEWS):
+        pad="16px" if i==0 else "12px"
+        border="border-top:1px solid #222;" if i else ""
+        summ=f'<tr><td style="padding:2px 18px 0;{FONT};color:#cfcfcf;font-size:14px;line-height:20px">{e(n["summary"])}</td></tr>' if n.get("summary") else ""
+        parts.append(f'<tr><td style="padding:{pad} 18px 2px;{border}{FONT}"><a href="{e(n["url"])}" style="color:#fff;text-decoration:none;font-size:17px;line-height:23px;font-weight:bold">{e(n["title"])}</a></td></tr>'+summ+f'<tr><td style="padding:4px 18px 10px;{FONT};color:#9a9aa8;font-size:12px">{e(n["source"])}</td></tr>')
+    rows.append(card("".join(parts)))
+    return rows
 def body(unsub):
     out=[]
     out.append(f'<div style="display:none;max-height:0;overflow:hidden">{e(preheader())}&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>')
@@ -101,6 +247,7 @@ def body(unsub):
         out+=fo_section()+deals_section()+epic_section()
     else:
         out+=epic_section()+fo_section()+deals_section()
+    out+=news_section()
     out.append(head("&#127918; Partner pick"))
     out.append(card(f'<tr><td style="padding:16px 18px 4px;{FONT}"><a href="{e(LOADED)}" style="color:#fff;text-decoration:none;font-size:19px;line-height:25px;font-weight:bold">Cheap game keys at Loaded</a> <span style="color:#77778a;font-size:12px">#ad</span></td></tr><tr><td style="padding:4px 18px 12px;{FONT};color:#cfcfcf;font-size:14px;line-height:21px">Loaded (formerly CDKeys) sells digital PC game keys, console credit and gift cards with instant email delivery. Check the region on the product page before you buy.</td></tr><tr><td style="padding:0 18px 18px">{btn(LOADED,"Browse Loaded")}</td></tr>'))
     out.append(card(f'<tr><td style="padding:16px 18px 4px;{FONT}"><a href="{e(AMAZON)}" style="color:#fff;text-decoration:none;font-size:19px;line-height:25px;font-weight:bold">Game deals on Amazon UK</a> <span style="color:#77778a;font-size:12px">#ad</span></td></tr><tr><td style="padding:4px 18px 12px;{FONT};color:#cfcfcf;font-size:14px;line-height:21px">Today&rsquo;s Amazon UK deals on games, consoles and accessories.</td></tr><tr><td style="padding:0 18px 18px">{btn(AMAZON,"See Amazon deals")}</td></tr>'))
@@ -121,8 +268,18 @@ def text(unsub):
         return ["FREE ON OTHER STORES (via GamerPower)"]+[f'- {g["title"]} ({g["store"]}) - FREE '+(f'until {ends(g)}' if g.get("ends") else 'for a limited time')+f'\n  {g["url"]}' for g in fo]+[""]
     def deals_text():
         return ["TODAY'S TOP PC DEALS"]+[f'- {g["title"]} -{g["savings"]}%: {usd(g["sale"])} (was {usd(g["normal"])}) at {g["store"]}\n  {g["url"]}' for g in deals]
+    def news_text():
+        if not NEWS: return []
+        lines=["GAMING NEWS"]
+        for n in NEWS:
+            line=f'- {n["title"]} ({n["source"]})'
+            if n.get("summary"): line+=f'\n  {n["summary"]}'
+            line+=f'\n  {n["url"]}'
+            lines.append(line)
+        return lines+[""]
     if VARIETY: L+=fo_text()+deals_text()+([""] if deals else [])+epic_text()
     else: L+=epic_text()+fo_text()+deals_text()
+    L+=news_text()
     L+=["","Prices in US dollars from CheapShark; UK prices may differ.","PARTNER PICK (#ad): Cheap game keys at Loaded (formerly CDKeys)","  "+LOADED,"PARTNER PICK (#ad): Game deals on Amazon UK","  "+AMAZON,"","All deals: "+SITE,"Follow us: Instagram @pixelsteals, TikTok @pixel.steals, Facebook https://www.facebook.com/profile.php?id=61595512350372, Bluesky @pixelsteals.bsky.social","","Happy hunting,","The PixelSteals team","",f"Unsubscribe: {unsub}",f"Privacy: {SITE}privacy.html","Some links are affiliate links; we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases."]
     return "\n".join(L)
 def unsub_link(email):
@@ -144,8 +301,10 @@ else:
 msgs=[{"from":FROM,"to":[m],"subject":subject,"html":body(unsub_link(m)),"text":text(unsub_link(m)),
        "headers":{"List-Unsubscribe":f"<{unsub_link(m)}>","List-Unsubscribe-Post":"List-Unsubscribe=One-Click"}} for m in confirmed]
 if DRY:
-    u="https://example.invalid/unsub"; print("VARIETY="+str(VARIETY)); print("Subject: "+subject); print(body(u))
-    if os.environ.get("DRY_TEXT"): open(os.environ["DRY_TEXT"],"w").write("Subject: "+subject+"\nVARIETY="+str(VARIETY)+"\n\n"+text(u))
+    u="https://example.invalid/unsub"; html_out=body(u); text_out=text(u)
+    print("VARIETY="+str(VARIETY)); print("Subject: "+subject); print(html_out)
+    if os.environ.get("DRY_TEXT"): open(os.environ["DRY_TEXT"],"w").write("Subject: "+subject+"\nVARIETY="+str(VARIETY)+"\n\n"+text_out)
+    if os.environ.get("DRY_HTML"): open(os.environ["DRY_HTML"],"w").write(html_out)
     sys.exit(0)
 UKDATE=datetime.datetime.now(__import__("zoneinfo").ZoneInfo("Europe/London")).date()
 print(f"{len(confirmed)} confirmed contacts"); print("VARIETY="+str(VARIETY)); print("Subject: "+subject)
