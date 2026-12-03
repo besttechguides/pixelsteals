@@ -186,7 +186,7 @@ page("guides/index.html", "Guides", "PixelSteals guides to free games, PC game d
      "".join(f'<h2><a href="/guides/{f}">{e(t)}</a></h2><p class=m>{e(s)}</p>' for f, t, s in G))
 page("about.html", "About", "About PixelSteals: an independent UK site tracking free games and PC game deals.", """
 <h1>About PixelSteals</h1>
-<p>PixelSteals is a small, independent UK site for people who love games and tech but don't love paying full price. We track free games and well-reviewed PC deals every day and publish them here and in a free daily email.</p>
+<p>PixelSteals is a small, independent UK site for people who love games and tech but don't love paying full price. We track free games and well-reviewed PC deals every day and publish them here and in a free daily email, which also includes a short gaming news roundup.</p>
 <h2>How it works</h2>
 <p>Deal data comes from public sources: the Epic Games Store's free-games feed and <a href="https://www.cheapshark.com">CheapShark</a>, a price-comparison service covering legitimate digital stores. Our pages update automatically each morning, with the time of the last update shown on every data page. Our guides are written for UK players, with prices taken from official sources and dated so you know how fresh they are.</p>
 <h2>What we won't do</h2>
