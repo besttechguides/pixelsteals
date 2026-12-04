@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-03T10:43Z",
+ "updated": "2026-12-04T08:17Z",
  "epic": [
   {
-   "title": "Firestone \u2013 Idle Clicker Online RPG",
-   "ends": "2026-12-03T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/firestone-online-idle-rpg-bfd04b",
-   "img": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg"
-  },
-  {
-   "title": "Bread and Fred",
-   "ends": "2026-12-03T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/bread-and-fred-1db362",
-   "img": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg"
+   "title": "Strange Antiquities",
+   "ends": "2026-12-10T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/strange-antiquities-e37660",
+   "img": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Strange Antiquities",
-   "starts": "2026-12-03T16:00:00.000Z",
-   "ends": "2026-12-10T16:00:00.000Z"
+   "title": "Mystery Game 1 - Holiday Sale 2026",
+   "starts": "2026-12-10T16:00:00.000Z",
+   "ends": "2026-12-17T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -49,6 +43,13 @@
    "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
    "ends": "2026-12-31T23:59:00Z"
+  },
+  {
+   "title": "Die Young",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/die-young",
+   "img": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+   "ends": null
   },
   {
    "title": "Mysterious House",
@@ -98,24 +99,62 @@
    "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
    "ends": null
-  },
-  {
-   "title": "GigaBash",
-   "store": "Stove",
-   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
-   "ends": null
   }
  ],
  "deals": [
   {
-   "title": "Bread and Fred",
+   "title": "Strange Antiquities",
    "store": "Epic Games Store",
    "sale": "0.00",
-   "normal": "14.99",
+   "normal": "17.99",
    "savings": 100,
-   "url": "https://www.cheapshark.com/redirect?dealID=%2F5DFE%2F2K%2FVul88oIaSEPBozm0YOSy8ep%2BifmrdL4J2o%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1607680/f5df5f261dc7c5c58bda1f1c3709fefa80d78466/capsule_231x87.jpg?t=1773071421"
+   "url": "https://www.cheapshark.com/redirect?dealID=mwGjRgAKr%2B6Y4t8zH5Xt21dTTiIPRf5q%2BGP3IuI%2FuPU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1794848784"
+  },
+  {
+   "title": "Waltz and Jam",
+   "store": "Steam",
+   "sale": "20.73",
+   "normal": "42.98",
+   "savings": 52,
+   "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796310196"
+  },
+  {
+   "title": "Super Meat Boy",
+   "store": "Steam",
+   "sale": "1.19",
+   "normal": "14.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/capsule_231x87.jpg?t=1700669950"
+  },
+  {
+   "title": "Crypt of the NecroDancer",
+   "store": "Steam",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=5Aiw0UGtePMGhVWUzvhkvd8VLBIn9OJEJ3%2BD4SSwr0k%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1796342161"
+  },
+  {
+   "title": "Crypt of the NecroDancer",
+   "store": "GOG",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=lrsvf%2FpbbYaIY8jJEYIhYFdVRbdB5rFU2iYWQIWABzM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1796342161"
+  },
+  {
+   "title": "Undertale",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "9.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=59lFoDjVJRYLp30FBR2CTbVqDc1pLUVdcrVhcRfvDqw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/capsule_231x87.jpg?t=1757349115"
   },
   {
    "title": "Valfaris",
@@ -125,15 +164,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=hesZl0YEEz4TlFRvpAlgjG94Q0F9wWmMGOSmDFpddPU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818"
-  },
-  {
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "store": "GameBillet",
-   "sale": "2.95",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
   },
   {
    "title": "Sid Meiers Civilization VI",
@@ -152,6 +182,15 @@
    "savings": 91,
    "url": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
+  },
+  {
+   "title": "Tower of Time",
+   "store": "Steam",
+   "sale": "1.74",
+   "normal": "24.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=gguSIDvjtEBR2As2%2FU3Glxf0%2Fjy54H%2F1eY6OEMUsSy8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/617480/75e6dee24eecc1fb9f7d4f0b0f2b7a3a6ff207a0/capsule_231x87.jpg?t=1792690422"
   },
   {
    "title": "The Making of Karateka",
@@ -190,6 +229,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1919470/a3d0ce0907a9a09d0601b1536bcb054a1f833586/capsule_231x87.jpg?t=1781273808"
   },
   {
+   "title": "Project Warlock",
+   "store": "Steam",
+   "sale": "1.20",
+   "normal": "12.00",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=kHGFjLRC8FsW%2BaP58C8YVg6vSyDpgYeDxzukpKqnBN4%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/893680/9905f30c98caa941315f4e3c663f001fcf0fb4ba/capsule_231x87.jpg?t=1796320937"
+  },
+  {
    "title": "Mortal Kombat 11 Ultimate",
    "store": "IndieGala",
    "sale": "7.49",
@@ -199,58 +247,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
   },
   {
-   "title": "Joe Danger 2: The Movie",
-   "store": "WinGameStore",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=QnI79INhhm9MhS53%2FNxMNfNg8JM3elW4u1MH5W9VnTg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
-  },
-  {
-   "title": "Red Dead Redemption 2",
-   "store": "GreenManGaming",
-   "sale": "12.00",
-   "normal": "59.99",
-   "savings": 80,
-   "url": "https://www.cheapshark.com/redirect?dealID=vRipmlfXyzLEFZN3L1vD0CqlPlumbxzPAooThDLznDU%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961"
-  },
-  {
-   "title": "Tomb Raider: Underworld",
-   "store": "GOG",
-   "sale": "0.99",
-   "normal": "8.99",
-   "savings": 89,
-   "url": "https://www.cheapshark.com/redirect?dealID=TWuNOlsFJM2gN42GycbcaAcOz06DkD7MNQbhQYBcGmM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8140/capsule_231x87.jpg?t=1729009496"
-  },
-  {
-   "title": "Ken Follett's The Pillars of the Earth",
-   "store": "GameBillet",
-   "sale": "1.55",
-   "normal": "19.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=zsLS12Zpa4XbQ4DMKcC6ZGnMlV0o%2Bik4dQM168QrJsM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/234270/capsule_231x87.jpg?t=1793892015"
-  },
-  {
-   "title": "Aces and Adventures",
-   "store": "GameBillet",
-   "sale": "1.45",
-   "normal": "19.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
-  },
-  {
-   "title": "SteamWorld Dig 2",
+   "title": "Space Haven",
    "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/capsule_231x87.jpg?t=1726132098"
+   "sale": "8.49",
+   "normal": "24.99",
+   "savings": 66,
+   "url": "https://www.cheapshark.com/redirect?dealID=mPk9sfMall3e%2B%2FJnobTB02%2BQfXA5T1b%2FwSEjONl4Yak%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/54abf3d574c310a2e73cd89734fb4cbd3b6a21ff/capsule_231x87.jpg?t=1793876862"
   },
   {
    "title": "WRC 9 FIA World Rally Championship",
@@ -263,66 +266,57 @@
   },
   {
    "title": "Joe Danger 2: The Movie",
-   "store": "GameBillet",
-   "sale": "1.15",
+   "store": "WinGameStore",
+   "sale": "1.49",
    "normal": "14.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=V5ZXzLwey%2F7XsvJF%2Bj6W6p2u06my42zmVrgE6RKFPAM%3D",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=QnI79INhhm9MhS53%2FNxMNfNg8JM3elW4u1MH5W9VnTg%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
   },
   {
-   "title": "Hogwarts Legacy",
-   "store": "AllYouPlay",
-   "sale": "6.00",
-   "normal": "59.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=65BeHTvWWhNZtgp%2FR3mXluBiye8yNPVo4Q5%2Fl9bm2go%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992"
+   "title": "The Last Campfire",
+   "store": "WinGameStore",
+   "sale": "1.59",
+   "normal": "14.99",
+   "savings": 89,
+   "url": "https://www.cheapshark.com/redirect?dealID=Bqq%2BdBG6y5HTid4K2XW7Q4%2F3bDgWOSIjrfs7wJfVWbQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727"
   },
   {
-   "title": "Tomb Raider: Legend",
+   "title": "Wraith: The Oblivion - Afterlife",
+   "store": "Steam",
+   "sale": "0.99",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=IQnPneHZlKIz9yOuqSGWn2oZ7eiV211prAJ82KvGz4o%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1386870/a958465c7e61c019f3a74a5f155911a855ca7fdf/capsule_231x87.jpg?t=1733840140"
+  },
+  {
+   "title": "Tomb Raider: Underworld",
    "store": "GOG",
    "sale": "0.99",
-   "normal": "6.99",
-   "savings": 86,
-   "url": "https://www.cheapshark.com/redirect?dealID=8iHj5d16z9lAR3ts21XTSPFvGrQM5FPiAiqotWZ29Gc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7000/capsule_231x87.jpg?t=1729009388"
+   "normal": "8.99",
+   "savings": 89,
+   "url": "https://www.cheapshark.com/redirect?dealID=TWuNOlsFJM2gN42GycbcaAcOz06DkD7MNQbhQYBcGmM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8140/capsule_231x87.jpg?t=1729009496"
   },
   {
-   "title": "Joe Danger 2: The Movie",
-   "store": "AllYouPlay",
-   "sale": "1.50",
+   "title": "Alan Wake",
+   "store": "Steam",
+   "sale": "2.24",
    "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Z%2B7eau61NKIlHl0na4V4ZulusedCWiolmCg5xekgTng%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/a0e04fbe5de4b8116dbf8102354fcf4db5503fe1/capsule_231x87.jpg?t=1769717716"
   },
   {
-   "title": "Cruelty Squad",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
+   "title": "Riders Republic",
+   "store": "GreenManGaming",
+   "sale": "4.00",
+   "normal": "39.99",
    "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388770/capsule_231x87.jpg?t=1740330233"
-  },
-  {
-   "title": "King's Bounty: Armored Princess",
-   "store": "GameBillet",
-   "sale": "1.24",
-   "normal": "9.99",
-   "savings": 88,
-   "url": "https://www.cheapshark.com/redirect?dealID=UgF1pmUVdrVY9a7XfA%2FgitTrGvTcn1%2BVl%2BE8iTGeMrY%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3170/3743302f7350d1fc53f377a6cf6fe7d1b59b7849/capsule_231x87.jpg?t=1786626361"
-  },
-  {
-   "title": "Dr. Fetus Mean Meat Machine",
-   "store": "Steam",
-   "sale": "0.99",
-   "normal": "9.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Rq7CilO8xwyqqHx0Wl9p%2F8G9YkP9NHgVXuMobgNNKP8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2228030/capsule_231x87.jpg?t=1717679134"
+   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/08b6b879baa6e345bd4f57ef656b35dffd4dc828/capsule_231x87.jpg?t=1796292937"
   }
  ]
 }
