@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:17Z",
+ "updated": "2026-12-05T17:30Z",
  "epic": [
   {
    "title": "Strange Antiquities",
@@ -118,7 +118,7 @@
    "normal": "42.98",
    "savings": 52,
    "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796378218"
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796465290"
   },
   {
    "title": "Super Meat Boy",
@@ -247,6 +247,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/329380/capsule_231x87.jpg?t=1747738919"
   },
   {
+   "title": "Always Sometimes Monsters",
+   "store": "GOG",
+   "sale": "0.99",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=75Z9trEYEL5F56ALwQGFO%2Bcq2ix2HUHAfAool%2FMIiio%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274310/capsule_231x87.jpg?t=1733936599"
+  },
+  {
    "title": "Wraith: The Oblivion - Afterlife",
    "store": "Steam",
    "sale": "0.99",
@@ -308,15 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=65BeHTvWWhNZtgp%2FR3mXluBiye8yNPVo4Q5%2Fl9bm2go%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992"
-  },
-  {
-   "title": "Control Ultimate Edition",
-   "store": "Steam",
-   "sale": "5.99",
-   "normal": "39.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=feQSLZIzxKb6QDHbvEx8M35I%2BUwY5gZLIxaBgqHaC6s%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_231x87.jpg?t=1781607969"
   }
  ]
 }
