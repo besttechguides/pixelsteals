@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:27Z",
+ "updated": "2026-12-05T08:17Z",
  "epic": [
   {
    "title": "Strange Antiquities",
@@ -16,13 +16,6 @@
   }
  ],
  "free_other": [
-  {
-   "title": "Ba B\u1ecb",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/n-a",
-   "img": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-   "ends": "2026-12-04T23:59:00Z"
-  },
   {
    "title": "Overclocked: A History of Violence",
    "store": "GOG",
@@ -99,6 +92,13 @@
    "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
    "ends": null
+  },
+  {
+   "title": "GigaBash",
+   "store": "Stove",
+   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
+   "ends": null
   }
  ],
  "deals": [
@@ -118,7 +118,7 @@
    "normal": "42.98",
    "savings": 52,
    "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796375278"
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796378218"
   },
   {
    "title": "Super Meat Boy",
@@ -166,15 +166,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818"
   },
   {
-   "title": "Sid Meiers Civilization VI",
-   "store": "GameBillet",
-   "sale": "5.36",
-   "normal": "59.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/capsule_231x87.jpg?t=1792718069"
-  },
-  {
    "title": "Shadow Tactics: Blades of the Shogun",
    "store": "WinGameStore",
    "sale": "3.49",
@@ -193,13 +184,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/617480/75e6dee24eecc1fb9f7d4f0b0f2b7a3a6ff207a0/capsule_231x87.jpg?t=1792690422"
   },
   {
-   "title": "The Making of Karateka",
-   "store": "WinGameStore",
-   "sale": "3.19",
-   "normal": "19.99",
-   "savings": 84,
-   "url": "https://www.cheapshark.com/redirect?dealID=gqQTXIZc%2FVPxvwnhrGs%2BD5F4Tt2kHgXg7khrGi9rb4I%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1163060/capsule_231x87.jpg?t=1773073858"
+   "title": "GRIP: Combat Racing",
+   "store": "Steam",
+   "sale": "2.98",
+   "normal": "44.98",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=FYkc9rJX1dCWV3lNGrIJGadw3hNLLiEkZQwxmMCYzL8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396900/capsule_231x87.jpg?t=1795193591"
   },
   {
    "title": "Tomb Raider: Anniversary",
@@ -229,15 +220,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg?t=1793616299"
   },
   {
-   "title": "Atari 50: The Anniversary Celebration",
-   "store": "WinGameStore",
-   "sale": "2.89",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=W7k2a6ggjcftaRE9dyK1FRNqBUL27sD1HxuDBsPYhNI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1919470/a3d0ce0907a9a09d0601b1536bcb054a1f833586/capsule_231x87.jpg?t=1781273808"
-  },
-  {
    "title": "Project Warlock",
    "store": "Steam",
    "sale": "1.20",
@@ -245,15 +227,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=kHGFjLRC8FsW%2BaP58C8YVg6vSyDpgYeDxzukpKqnBN4%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/893680/9905f30c98caa941315f4e3c663f001fcf0fb4ba/capsule_231x87.jpg?t=1796320937"
-  },
-  {
-   "title": "Mortal Kombat 11 Ultimate",
-   "store": "IndieGala",
-   "sale": "7.49",
-   "normal": "59.99",
-   "savings": 88,
-   "url": "https://www.cheapshark.com/redirect?dealID=DtU2qszJfwxgiVzzEPdn9rqBH1gjiglEG1HrDzzPlRI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
   },
   {
    "title": "Space Haven",
@@ -265,31 +238,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/54abf3d574c310a2e73cd89734fb4cbd3b6a21ff/capsule_231x87.jpg?t=1793876862"
   },
   {
-   "title": "WRC 9 FIA World Rally Championship",
-   "store": "GreenManGaming",
-   "sale": "4.00",
-   "normal": "39.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
-  },
-  {
-   "title": "Joe Danger 2: The Movie",
-   "store": "WinGameStore",
+   "title": "Stealth Inc. 2: A Game of Clones",
+   "store": "GOG",
    "sale": "1.49",
    "normal": "14.99",
    "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=QnI79INhhm9MhS53%2FNxMNfNg8JM3elW4u1MH5W9VnTg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
-  },
-  {
-   "title": "The Last Campfire",
-   "store": "WinGameStore",
-   "sale": "1.59",
-   "normal": "14.99",
-   "savings": 89,
-   "url": "https://www.cheapshark.com/redirect?dealID=Bqq%2BdBG6y5HTid4K2XW7Q4%2F3bDgWOSIjrfs7wJfVWbQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727"
+   "url": "https://www.cheapshark.com/redirect?dealID=QiT7o6p0pxqwij14zd0H2qcmyyVhm%2FVzKvhKu8jgd8c%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/329380/capsule_231x87.jpg?t=1747738919"
   },
   {
    "title": "Wraith: The Oblivion - Afterlife",
@@ -317,6 +272,51 @@
    "savings": 85,
    "url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/a0e04fbe5de4b8116dbf8102354fcf4db5503fe1/capsule_231x87.jpg?t=1769717716"
+  },
+  {
+   "title": "The Darkness II",
+   "store": "Steam",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=4VGW4ix4gorvRoqMdDrM%2FGPsr4Bfnb7Y7CsjdKijUFU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/67370/capsule_231x87.jpg?t=1728674715"
+  },
+  {
+   "title": "Project Warlock",
+   "store": "GOG",
+   "sale": "1.19",
+   "normal": "12.00",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=ovurt5p6ku7JUArBsiIVHJh7wySxOufXNpC4J%2FEqt5s%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/893680/9905f30c98caa941315f4e3c663f001fcf0fb4ba/capsule_231x87.jpg?t=1796320937"
+  },
+  {
+   "title": "SteamWorld Dig 2",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/capsule_231x87.jpg?t=1726132098"
+  },
+  {
+   "title": "Hogwarts Legacy",
+   "store": "AllYouPlay",
+   "sale": "6.00",
+   "normal": "59.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=65BeHTvWWhNZtgp%2FR3mXluBiye8yNPVo4Q5%2Fl9bm2go%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992"
+  },
+  {
+   "title": "Control Ultimate Edition",
+   "store": "Steam",
+   "sale": "5.99",
+   "normal": "39.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=feQSLZIzxKb6QDHbvEx8M35I%2BUwY5gZLIxaBgqHaC6s%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_231x87.jpg?t=1781607969"
   }
  ]
 }
