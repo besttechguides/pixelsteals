@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:30Z",
+ "updated": "2026-12-06T08:17Z",
  "epic": [
   {
    "title": "Strange Antiquities",
@@ -16,13 +16,6 @@
   }
  ],
  "free_other": [
-  {
-   "title": "Overclocked: A History of Violence",
-   "store": "GOG",
-   "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
-   "ends": "2026-12-05T23:59:00Z"
-  },
   {
    "title": "Lonely in the Winter",
    "store": "itch.io",
@@ -99,6 +92,13 @@
    "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
    "ends": null
+  },
+  {
+   "title": "Dual Chroma: Academy Carols",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+   "ends": null
   }
  ],
  "deals": [
@@ -110,24 +110,6 @@
    "savings": 100,
    "url": "https://www.cheapshark.com/redirect?dealID=mwGjRgAKr%2B6Y4t8zH5Xt21dTTiIPRf5q%2BGP3IuI%2FuPU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1794848784"
-  },
-  {
-   "title": "Waltz and Jam",
-   "store": "Steam",
-   "sale": "20.73",
-   "normal": "42.98",
-   "savings": 52,
-   "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796465290"
-  },
-  {
-   "title": "Super Meat Boy",
-   "store": "Steam",
-   "sale": "1.19",
-   "normal": "14.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=Fs%2BQgmFZf9VVUIOJkAyGLakgSUq%2BFTHMuSGkS6qrs34%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/capsule_231x87.jpg?t=1700669950"
   },
   {
    "title": "Crypt of the NecroDancer",
@@ -164,6 +146,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=hesZl0YEEz4TlFRvpAlgjG94Q0F9wWmMGOSmDFpddPU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818"
+  },
+  {
+   "title": "WRC 9 FIA World Rally Championship",
+   "store": "Steam",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=DDrPikONqnsaoo%2BvSNpTRn%2FwjZncJs8B85qbBOQUSQg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
   },
   {
    "title": "Shadow Tactics: Blades of the Shogun",
@@ -220,6 +211,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg?t=1793616299"
   },
   {
+   "title": "Blasphemous",
+   "store": "Steam",
+   "sale": "2.49",
+   "normal": "24.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=ZSLJFGK%2FaxD5j5hNK7BA0qH9XeE1LPRUJ2TshhWAtxg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774361/capsule_231x87.jpg?t=1780479368"
+  },
+  {
    "title": "Project Warlock",
    "store": "Steam",
    "sale": "1.20",
@@ -245,6 +245,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=QiT7o6p0pxqwij14zd0H2qcmyyVhm%2FVzKvhKu8jgd8c%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/329380/capsule_231x87.jpg?t=1747738919"
+  },
+  {
+   "title": "RoboCop: Rogue City",
+   "store": "Steam",
+   "sale": "3.99",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=d%2FXXjbO7jDIH8lSTy2bcGxzfizt4ks30TNnN9hb7Zss%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1681430/capsule_231x87.jpg?t=1778174302"
   },
   {
    "title": "Always Sometimes Monsters",
@@ -301,22 +310,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/893680/9905f30c98caa941315f4e3c663f001fcf0fb4ba/capsule_231x87.jpg?t=1796320937"
   },
   {
-   "title": "SteamWorld Dig 2",
+   "title": "Chef Life: A Restaurant Simulator",
    "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
+   "sale": "2.99",
+   "normal": "29.99",
    "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/capsule_231x87.jpg?t=1726132098"
-  },
-  {
-   "title": "Hogwarts Legacy",
-   "store": "AllYouPlay",
-   "sale": "6.00",
-   "normal": "59.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=65BeHTvWWhNZtgp%2FR3mXluBiye8yNPVo4Q5%2Fl9bm2go%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992"
+   "url": "https://www.cheapshark.com/redirect?dealID=sQ%2BzVcKllPRZoqj9wUzTaqZe0VutEgzTfIcbJKNjNQ4%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1122340/capsule_231x87.jpg?t=1764149285"
   }
  ]
 }
