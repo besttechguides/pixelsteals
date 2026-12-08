@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:17Z",
+ "updated": "2026-12-08T20:55Z",
  "epic": [
   {
    "title": "Strange Antiquities",
@@ -22,13 +22,6 @@
    "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
    "ends": "2026-12-31T23:59:00Z"
-  },
-  {
-   "title": "Die Young",
-   "store": "IndieGala",
-   "url": "https://www.gamerpower.com/open/die-young",
-   "img": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
-   "ends": null
   },
   {
    "title": "Mysterious House",
@@ -130,6 +123,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=MNeCPwsOA2Ep3wim%2FLwY4C0rcPZGEkwjwOSlzBwXs8c%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/capsule_231x87.jpg?t=1793958852"
+  },
+  {
+   "title": "Chained Echoes",
+   "store": "Steam",
+   "sale": "4.99",
+   "normal": "24.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=7%2Fysh7QYPn6FGpW8osHl0KTf49hL%2F%2FZHhjxTpzHghu0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229240/capsule_231x87.jpg?t=1796652333"
   },
   {
    "title": "Freedom Fighters",
@@ -301,15 +303,6 @@
    "savings": 85,
    "url": "https://www.cheapshark.com/redirect?dealID=RneahqTCq%2BKwYNvmRGPD3lfR5mt93egyAONAFi64qpc%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2103680/capsule_231x87.jpg?t=1727787632"
-  },
-  {
-   "title": "Undertale",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "9.99",
-   "savings": 80,
-   "url": "https://www.cheapshark.com/redirect?dealID=59lFoDjVJRYLp30FBR2CTbVqDc1pLUVdcrVhcRfvDqw%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/capsule_231x87.jpg?t=1757349115"
   }
  ]
 }
