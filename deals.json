@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:09Z",
+ "updated": "2026-12-08T08:17Z",
  "epic": [
   {
    "title": "Strange Antiquities",
@@ -105,6 +105,42 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1794848784"
   },
   {
+   "title": "LIMBO",
+   "store": "Steam",
+   "sale": "1.24",
+   "normal": "12.49",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/capsule_231x87.jpg?t=1761819450"
+  },
+  {
+   "title": "Hitman 2: Silent Assassin",
+   "store": "Steam",
+   "sale": "0.89",
+   "normal": "8.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=9LFlfPPXEpdvcFz68YG4VUutBRsMNuc2at1lcODyQYk%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6850/capsule_231x87.jpg?t=1732293077"
+  },
+  {
+   "title": "INSIDE",
+   "store": "Steam",
+   "sale": "2.49",
+   "normal": "24.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=MNeCPwsOA2Ep3wim%2FLwY4C0rcPZGEkwjwOSlzBwXs8c%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/capsule_231x87.jpg?t=1793958852"
+  },
+  {
+   "title": "Freedom Fighters",
+   "store": "Steam",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=BJODKdo23Gp%2BdAVErkHh9KLxu%2BaEIA3Hk%2FJC9RDburU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1347780/capsule_231x87.jpg?t=1600704099"
+  },
+  {
    "title": "The Next Penelope",
    "store": "GamersGate",
    "sale": "1.30",
@@ -112,6 +148,24 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=Dkxi%2Fn68h6TnTvHwZleTrh37i4ysTgvMIK%2FQEvsc4bc%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332250/capsule_231x87.jpg?t=1781884634"
+  },
+  {
+   "title": "System Shock: Enhanced Edition",
+   "store": "Steam",
+   "sale": "1.49",
+   "normal": "9.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=jnbPaJAKkZgkQ8%2BNISd6nZ04bmQVgxs3spX9Aar0KOQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/410710/capsule_231x87.jpg?t=1774275834"
+  },
+  {
+   "title": "Invincible Presents: Atom Eve",
+   "store": "Steam",
+   "sale": "0.99",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=AdhSnoVmZe5ISORSl6Jj9Fg00WLrT%2F4UvC3FA9WXJZE%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2060870/capsule_231x87.jpg?t=1731368197"
   },
   {
    "title": "Crypt of the NecroDancer",
@@ -141,6 +195,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330820/capsule_231x87.jpg?t=1779486023"
   },
   {
+   "title": "Before Your Eyes",
+   "store": "Steam",
+   "sale": "0.99",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=zeU4JoXhmRl1nAdq5EQpr1HfjDyMwEr4ovlnOtjjx5U%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082430/capsule_231x87.jpg?t=1791145610"
+  },
+  {
    "title": "Assassins Creed Valhalla",
    "store": "Gamesplanet",
    "sale": "5.64",
@@ -166,6 +229,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=pwBfc7ANBMDSvhpNi3bkvCpBuG2negkJLfD3RwIo9G4%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/421740/capsule_231x87.jpg?t=1775042617"
+  },
+  {
+   "title": "Warhammer 40,000: Mechanicus",
+   "store": "Steam",
+   "sale": "3.49",
+   "normal": "34.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=EciVg%2BFEtvPzxbIdb1fIsQhnd98IaYt0bGkhu0eF57I%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/capsule_231x87.jpg?t=1747933345"
   },
   {
    "title": "Anarcute",
@@ -238,78 +310,6 @@
    "savings": 80,
    "url": "https://www.cheapshark.com/redirect?dealID=59lFoDjVJRYLp30FBR2CTbVqDc1pLUVdcrVhcRfvDqw%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/capsule_231x87.jpg?t=1757349115"
-  },
-  {
-   "title": "Green Hell",
-   "store": "Steam",
-   "sale": "2.49",
-   "normal": "24.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=iUVXeEDqxCFmRDPjCo1c%2BPX3LgmEOhKzlf5f8GcNcAM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/11b2c1dd531149d24a276ea0abae5f05b966f781/capsule_231x87.jpg?t=1783077147"
-  },
-  {
-   "title": "Dark Future: Blood Red States",
-   "store": "GamersGate",
-   "sale": "2.50",
-   "normal": "24.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=ZmMNzcj01p2EnRVxHtEu2%2B7C3ven5roNf0%2BxkbIH%2BIk%3D",
-   "img": "https://sttc.gamersgate.com/images/product/dark-future-blood-red-states/cover-180-d7cd23.jpg"
-  },
-  {
-   "title": "The Incredible Adventures of Van Helsing II",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=284ekiTZLB974cvEA6AVTxnVGAJjIHCW11yZPqPt6NI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/272470/capsule_231x87.jpg?t=1573827671"
-  },
-  {
-   "title": "Read Only Memories: NEURODIVER",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=vjE2wgQ1WFzFvtbeRn%2B0G8ikvO5KXj8KqHhUE0Dr6jk%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1293910/capsule_231x87.jpg?t=1736211713"
-  },
-  {
-   "title": "Valfaris",
-   "store": "GOG",
-   "sale": "2.49",
-   "normal": "24.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=hesZl0YEEz4TlFRvpAlgjG94Q0F9wWmMGOSmDFpddPU%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818"
-  },
-  {
-   "title": "World Splitter",
-   "store": "GamersGate",
-   "sale": "0.80",
-   "normal": "7.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=1Y49iOBwSluKnP4VZcobpJPlqlL5DNpMts4xlgKD814%3D",
-   "img": "https://sttc.gamersgate.com/images/product/world-splitter/cover-180-e510da.jpg"
-  },
-  {
-   "title": "Deathtrap",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=BjftrJNlNWhwa1WnQbhUdiM2M7WsTw8tN9aLx8qCQ3I%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/310510/capsule_231x87.jpg?t=1618303780"
-  },
-  {
-   "title": "The Incredible Adventures of Van Helsing Final Cut",
-   "store": "GamersGate",
-   "sale": "4.50",
-   "normal": "44.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=l5FbkVI0%2Bd7YA8UMb8lejN2y3l%2FjPWAXy9vRoKJqw6U%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400170/capsule_231x87.jpg?t=1618303802"
   }
  ]
 }
