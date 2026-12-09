@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:17Z",
+ "updated": "2026-12-09T23:42Z",
  "epic": [
   {
    "title": "Strange Antiquities",
@@ -16,6 +16,13 @@
   }
  ],
  "free_other": [
+  {
+   "title": "Call of Juarez: Gunslinger",
+   "store": "Steam",
+   "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+   "img": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
+   "ends": "2026-12-11T23:59:00Z"
+  },
   {
    "title": "Rulebound",
    "store": "itch.io",
@@ -98,6 +105,24 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1794848784"
   },
   {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "IndieGala",
+   "sale": "8.88",
+   "normal": "39.99",
+   "savings": 78,
+   "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "WinGameStore",
+   "sale": "9.19",
+   "normal": "39.99",
+   "savings": 77,
+   "url": "https://www.cheapshark.com/redirect?dealID=aymbLiXk9HqRzVGZS%2B2cilmOHdlPAnRyWpf6%2FrdJM%2Bg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
    "title": "LIMBO",
    "store": "Steam",
    "sale": "1.24",
@@ -143,6 +168,87 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
+   "title": "Aces and Adventures",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=9TZMaGpmnmCL%2BcMhhVU%2BJw6UO9Qs%2BceKs5A%2Bk05E97Y%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
+  },
+  {
+   "title": "Joe Danger 2: The Movie",
+   "store": "Steam",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=iDT6jPYn7qH4gC%2FYq%2BLd8m5YqFiSnGBoN0o3uELzVnA%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
+  },
+  {
+   "title": "Fell Seal: Arbiter's Mark",
+   "store": "Steam",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=7CGhpKOGh2iarxBhxvp%2BKeILgwHQNu05RafNX6DF3s8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/capsule_231x87.jpg?t=1789474578"
+  },
+  {
+   "title": "Metro Exodus",
+   "store": "WinGameStore",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Ikk%2BK6Lf60pn9xKJeKE%2BNl%2BenxYPg98jV9OstOVNFIA%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1796835825"
+  },
+  {
+   "title": "Flipping Death",
+   "store": "Steam",
+   "sale": "1.19",
+   "normal": "19.99",
+   "savings": 94,
+   "url": "https://www.cheapshark.com/redirect?dealID=dx2BJM9Bdlh0Kzf9owxlOJgfH4L6yeU%2F0%2ByY1bQzBEs%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/capsule_231x87.jpg?t=1587728311"
+  },
+  {
+   "title": "Everspace",
+   "store": "GameBillet",
+   "sale": "1.71",
+   "normal": "19.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=EYPtw%2BvPsLZhk%2BukzJ%2BobkBf3kElKbZ0PgFTqDcDfn4%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
+  },
+  {
+   "title": "The Last Campfire",
+   "store": "Steam",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=zuntj1DasObDdfuFNldS4TeW0RAR%2BpeRN94RorhGLdg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/capsule_231x87.jpg?t=1725272727"
+  },
+  {
+   "title": "Cursed to Golf",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=QQJrXHufPXLRMgk5FTOzkyIvHbqQz%2BRpsmgCHv6%2FR3o%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1726120/capsule_231x87.jpg?t=1759331008"
+  },
+  {
+   "title": "Call of Juarez: Gunslinger",
+   "store": "GameBillet",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=9ZSgNa5eUmq9MiEp9i97g%2F4UqaJs6FmJykO8ksOhuc0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968"
+  },
+  {
    "title": "Call of Juarez: Gunslinger",
    "store": "GamersGate",
    "sale": "1.50",
@@ -159,6 +265,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=pbrlr8m5EeYKtmmHkAXWW8pGWkbCCXqLmLSZSmJ3pq0%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
+  },
+  {
+   "title": "The Knight Witch",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=MW0EcdyQsmhRGF1kVBljLrqclhy%2FLpJXtMUiV%2BLxX3M%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1872680/capsule_231x87.jpg?t=1778532415"
   },
   {
    "title": "Everspace",
@@ -179,15 +294,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
   },
   {
-   "title": "Everspace",
-   "store": "GameBillet",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=EYPtw%2BvPsLZhk%2BukzJ%2BobkBf3kElKbZ0PgFTqDcDfn4%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
-  },
-  {
    "title": "Chained Echoes",
    "store": "Steam",
    "sale": "4.99",
@@ -197,112 +303,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229240/capsule_231x87.jpg?t=1796652333"
   },
   {
-   "title": "Freedom Fighters",
+   "title": "Helheim Hassle",
    "store": "Steam",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=BJODKdo23Gp%2BdAVErkHh9KLxu%2BaEIA3Hk%2FJC9RDburU%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1347780/capsule_231x87.jpg?t=1600704099"
-  },
-  {
-   "title": "The Next Penelope",
-   "store": "GamersGate",
-   "sale": "1.30",
-   "normal": "12.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Dkxi%2Fn68h6TnTvHwZleTrh37i4ysTgvMIK%2FQEvsc4bc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332250/capsule_231x87.jpg?t=1781884634"
-  },
-  {
-   "title": "System Shock: Enhanced Edition",
-   "store": "Steam",
-   "sale": "1.49",
-   "normal": "9.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=jnbPaJAKkZgkQ8%2BNISd6nZ04bmQVgxs3spX9Aar0KOQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/410710/capsule_231x87.jpg?t=1774275834"
-  },
-  {
-   "title": "Invincible Presents: Atom Eve",
-   "store": "Steam",
-   "sale": "0.99",
-   "normal": "9.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=AdhSnoVmZe5ISORSl6Jj9Fg00WLrT%2F4UvC3FA9WXJZE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2060870/capsule_231x87.jpg?t=1731368197"
-  },
-  {
-   "title": "Crypt of the NecroDancer",
-   "store": "Steam",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=5Aiw0UGtePMGhVWUzvhkvd8VLBIn9OJEJ3%2BD4SSwr0k%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1796342161"
-  },
-  {
-   "title": "Fly'N",
-   "store": "GamersGate",
-   "sale": "1.00",
-   "normal": "9.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=d3Q8yrkjh1ycVzqnno8svDbbz1ToRxgnpVdVRXoBMlA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223730/capsule_231x87.jpg?t=1753954633"
-  },
-  {
-   "title": "2064: Read Only Memories",
-   "store": "GamersGate",
-   "sale": "1.00",
-   "normal": "9.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Nb6WIoXrBXpUgPWT0Cv0YmzbiBTNj7021%2BVBmLbrMMQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330820/capsule_231x87.jpg?t=1779486023"
-  },
-  {
-   "title": "Before Your Eyes",
-   "store": "Steam",
-   "sale": "0.99",
-   "normal": "9.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=zeU4JoXhmRl1nAdq5EQpr1HfjDyMwEr4ovlnOtjjx5U%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082430/capsule_231x87.jpg?t=1791145610"
-  },
-  {
-   "title": "Assassins Creed Valhalla",
-   "store": "Gamesplanet",
-   "sale": "5.64",
-   "normal": "59.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=sOko8ryj%2BhSITF%2Fvg4R1c6KfaQTNCSKamsf5m3cKjpA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_231x87.jpg?t=1795528347"
-  },
-  {
-   "title": "Crypt of the NecroDancer",
-   "store": "GOG",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=lrsvf%2FpbbYaIY8jJEYIhYFdVRbdB5rFU2iYWQIWABzM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1796342161"
-  },
-  {
-   "title": "Goetia",
-   "store": "Steam",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=pwBfc7ANBMDSvhpNi3bkvCpBuG2negkJLfD3RwIo9G4%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/421740/capsule_231x87.jpg?t=1775042617"
-  },
-  {
-   "title": "City of Beats",
-   "store": "Gamesplanet",
-   "sale": "2.63",
+   "sale": "1.19",
    "normal": "19.99",
-   "savings": 87,
-   "url": "https://www.cheapshark.com/redirect?dealID=%2BpNy06HTrU2D6dSW7MPlsemuSKOlX%2FuTju6IM9qiE2o%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1470390/capsule_231x87.jpg?t=1795133770"
+   "savings": 94,
+   "url": "https://www.cheapshark.com/redirect?dealID=QqBMs7m4CdK%2FAmfbqwtJguO%2FicxbAF4mU7N5i64VGlA%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1095120/capsule_231x87.jpg?t=1728990639"
   }
  ]
 }
