@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:55Z",
+ "updated": "2026-12-09T08:17Z",
  "epic": [
   {
    "title": "Strange Antiquities",
@@ -107,6 +107,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/capsule_231x87.jpg?t=1761819450"
   },
   {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "Gamesplanet",
+   "sale": "9.47",
+   "normal": "39.99",
+   "savings": 76,
+   "url": "https://www.cheapshark.com/redirect?dealID=AUvSqG%2BjgjZBM4JGg0dEDho7mk8Sxn2CpCvml8OEW40%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
    "title": "Hitman 2: Silent Assassin",
    "store": "Steam",
    "sale": "0.89",
@@ -123,6 +132,60 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=MNeCPwsOA2Ep3wim%2FLwY4C0rcPZGEkwjwOSlzBwXs8c%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/capsule_231x87.jpg?t=1793958852"
+  },
+  {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "GamersGate",
+   "sale": "10.00",
+   "normal": "39.99",
+   "savings": 75,
+   "url": "https://www.cheapshark.com/redirect?dealID=qC4WrLpAECdOAkMdFbFR6v1enxAovFyS9bUIR41KGmQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
+   "title": "Call of Juarez: Gunslinger",
+   "store": "GamersGate",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=cjyE2IH3K6sRF8wMLQI%2F1O%2BmyXWCN0OnBjasLmT%2FFeg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968"
+  },
+  {
+   "title": "Everspace",
+   "store": "Gamesplanet",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=pbrlr8m5EeYKtmmHkAXWW8pGWkbCCXqLmLSZSmJ3pq0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
+  },
+  {
+   "title": "Everspace",
+   "store": "WinGameStore",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=AEV5AlEuA2enugoX8%2Fa0iaW3YPFijaNvXY%2BLhOM3wNw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
+  },
+  {
+   "title": "Everspace",
+   "store": "GamersGate",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=EVrKEzoTK77HjSdIgAIuvoGwJXX6Br%2FFjODxHPA1nu8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
+  },
+  {
+   "title": "Everspace",
+   "store": "GameBillet",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=EYPtw%2BvPsLZhk%2BukzJ%2BobkBf3kElKbZ0PgFTqDcDfn4%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396750/capsule_231x87.jpg?t=1784066303"
   },
   {
    "title": "Chained Echoes",
@@ -233,76 +296,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/421740/capsule_231x87.jpg?t=1775042617"
   },
   {
-   "title": "Warhammer 40,000: Mechanicus",
-   "store": "Steam",
-   "sale": "3.49",
-   "normal": "34.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=EciVg%2BFEtvPzxbIdb1fIsQhnd98IaYt0bGkhu0eF57I%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/capsule_231x87.jpg?t=1747933345"
-  },
-  {
-   "title": "Anarcute",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=7gMaGKat0WxcaKBlOKN8o2%2BVmEPrUwuh0G3r3kJS%2F%2Fg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/390720/capsule_231x87.jpg?t=1781884646"
-  },
-  {
-   "title": "Tropico 3",
-   "store": "Steam",
-   "sale": "1.99",
+   "title": "City of Beats",
+   "store": "Gamesplanet",
+   "sale": "2.63",
    "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=rR7LqIwS6jZ0raFEXU577MgqK7CyWi%2Ff01OEPw6oHes%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/23490/capsule_231x87.jpg?t=1755702268"
-  },
-  {
-   "title": "This Way Madness Lies",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "9.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=DrxYs27FZnNCBPLfq2XnAQ%2BclLs%2BMrkekgULDskBN4o%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1318970/capsule_231x87.jpg?t=1678762520"
-  },
-  {
-   "title": "Battlefleet Gothic: Armada",
-   "store": "Gamesplanet",
-   "sale": "1.38",
-   "normal": "14.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=UossavXmwkC3Kx4kj6OgTngTGnWiArbjKl%2BxAiL3zbA%3D",
-   "img": "https://sttc.gamersgate.com/images/product/battlefleet-gothic-armada/cover-180-f855d4.jpg"
-  },
-  {
-   "title": "Monster Hunter World: Iceborne",
-   "store": "Gamesplanet",
-   "sale": "5.64",
-   "normal": "39.99",
-   "savings": 86,
-   "url": "https://www.cheapshark.com/redirect?dealID=r30vzAVB6V7TdrlaugHm0OjfKzttpS%2BBtp4vTvtASI8%3D",
-   "img": "https://sttc.gamersgate.com/images/product/monster-hunter-world-iceborne/cover-180-ea43cb.jpg"
-  },
-  {
-   "title": "Sunblaze",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=TiKC813n9L0RWJcOGpdOjIRnqyvZ3ppuKDE3VeRlnqg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1525660/capsule_231x87.jpg?t=1754388626"
-  },
-  {
-   "title": "Mediterranea Inferno",
-   "store": "Steam",
-   "sale": "2.24",
-   "normal": "14.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=RneahqTCq%2BKwYNvmRGPD3lfR5mt93egyAONAFi64qpc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2103680/capsule_231x87.jpg?t=1727787632"
+   "savings": 87,
+   "url": "https://www.cheapshark.com/redirect?dealID=%2BpNy06HTrU2D6dSW7MPlsemuSKOlX%2FuTju6IM9qiE2o%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1470390/capsule_231x87.jpg?t=1795133770"
   }
  ]
 }
