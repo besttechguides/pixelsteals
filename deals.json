@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-10T08:17Z",
+ "updated": "2026-12-11T02:02Z",
  "epic": [
   {
-   "title": "Strange Antiquities",
-   "ends": "2026-12-10T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/strange-antiquities-e37660",
-   "img": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
+   "title": "Skull and Bones Deluxe Edition",
+   "ends": "2026-12-17T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/skull-and-bones--deluxe-edition",
+   "img": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 1 - Holiday Sale 2026",
-   "starts": "2026-12-10T16:00:00.000Z",
-   "ends": "2026-12-17T16:00:00.000Z"
+   "title": "Mystery Game 2 - Holiday Sale 2026",
+   "starts": "2026-12-17T16:00:00.000Z",
+   "ends": "2026-12-18T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -112,13 +112,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968"
   },
   {
-   "title": "Strange Antiquities",
+   "title": "EA SPORTS PGA TOUR",
    "store": "Epic Games Store",
-   "sale": "0.00",
-   "normal": "17.99",
-   "savings": 100,
-   "url": "https://www.cheapshark.com/redirect?dealID=mwGjRgAKr%2B6Y4t8zH5Xt21dTTiIPRf5q%2BGP3IuI%2FuPU%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2885870/d21f711aacd73cf8aa99c7ec3c92f114afad8609/capsule_231x87.jpg?t=1794848784"
+   "sale": "6.99",
+   "normal": "69.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=d%2F76kKc8wzdFvnXE2GTj0ruDps28NPqKIfIvQ4AjZ8c%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
   },
   {
    "title": "BioShock",
@@ -139,6 +139,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1730172622"
   },
   {
+   "title": "Dont Stop, Girlypop!",
+   "store": "Gamesplanet",
+   "sale": "1.88",
+   "normal": "19.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=msu0%2BanMJrKmgos%2B7EdlTPNxEOdWKD2pDlBlwFeKzJ0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
+  },
+  {
    "title": "BioShock",
    "store": "GamersGate",
    "sale": "4.00",
@@ -148,13 +157,31 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1730172622"
   },
   {
+   "title": "Dont Stop, Girlypop!",
+   "store": "GamersGate",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Ykakzsdhian9XVN%2Br3OCAVoXF6jedTZqM99kQuslB%2F8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
+  },
+  {
+   "title": "Destiny 2: The Final Shape",
+   "store": "Epic Games Store",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=KbnBFxdKXWYbNjWhGTa9j5Pn7e4glbvnY99hz%2BL721c%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
+  },
+  {
    "title": "BioShock 2",
    "store": "GameBillet",
    "sale": "1.80",
    "normal": "19.99",
    "savings": 91,
    "url": "https://www.cheapshark.com/redirect?dealID=7BKG%2FE%2B1t%2FO%2FPO6pw0wAqXmrrYtrWAODL0urj14WMdM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1730174099"
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
   },
   {
    "title": "BioShock 2",
@@ -163,7 +190,7 @@
    "normal": "19.99",
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=eIC7rg3p0JS%2Fgg6Uiog7o9ICh1K3ZemzjMsUVBebTJw%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1730174099"
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
   },
   {
    "title": "BioShock 2",
@@ -172,7 +199,16 @@
    "normal": "19.99",
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=Mp%2BYJYqB2mMdRDU5AOHlz6gnIrcTMsBjboqOFek0D0k%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1730174099"
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
+  },
+  {
+   "title": "BioShock 2",
+   "store": "Steam",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=O%2BSZ%2FWxXnuj0dNBuB1ytb2ytFK8WOK%2FfmZWTYDPjTF4%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
   },
   {
    "title": "Disco Elysium - The Final Cut",
@@ -202,6 +238,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/capsule_231x87.jpg?t=1761819450"
   },
   {
+   "title": "Dead Space",
+   "store": "Epic Games Store",
+   "sale": "5.99",
+   "normal": "59.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=IZTv4MDBJpzBV0rpqS22LGkNKSHlCD5y4zBZoJsfts8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/capsule_231x87.jpg?t=1777396576"
+  },
+  {
    "title": "Disco Elysium - The Final Cut",
    "store": "Gamesplanet",
    "sale": "9.47",
@@ -218,6 +263,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=9LFlfPPXEpdvcFz68YG4VUutBRsMNuc2at1lcODyQYk%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6850/capsule_231x87.jpg?t=1732293077"
+  },
+  {
+   "title": "The Witcher 3: Wild Hunt  Remastered",
+   "store": "GOG",
+   "sale": "19.99",
+   "normal": "49.99",
+   "savings": 60,
+   "url": "https://www.cheapshark.com/redirect?dealID=OR%2BVz0QIAULaNU5tjUdvoTs3iqGm6lodrS%2BXzXvxPXg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/18d06e8c33631b92a9727ac73cce3f4d81168ce8/capsule_231x87.jpg?t=1793900434"
   },
   {
    "title": "GUILTY GEAR Xrd -SIGN-",
@@ -238,6 +292,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/capsule_231x87.jpg?t=1793958852"
   },
   {
+   "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
+   "store": "GOG",
+   "sale": "2.99",
+   "normal": "19.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=wbwSwOEEf%2FXwtxjY8CVuiEfXM4NXhJq6i8wy%2FJbS5aY%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20920/capsule_231x87.jpg?t=1761657279"
+  },
+  {
    "title": "Disco Elysium - The Final Cut",
    "store": "GamersGate",
    "sale": "10.00",
@@ -247,76 +310,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
-   "title": "Aces and Adventures",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=9TZMaGpmnmCL%2BcMhhVU%2BJw6UO9Qs%2BceKs5A%2Bk05E97Y%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
-  },
-  {
-   "title": "Distrust",
-   "store": "GamersGate",
-   "sale": "0.78",
-   "normal": "12.99",
-   "savings": 94,
-   "url": "https://www.cheapshark.com/redirect?dealID=BWPGMQhkLxKrCh4zNsz%2FmIwk9dpGEtmL6gYBc%2BXjHUg%3D",
-   "img": "https://sttc.gamersgate.com/images/product/distrust/cover-180-da9b04.jpg"
-  },
-  {
-   "title": "Deus Ex: Human Revolution - Director's Cut",
-   "store": "Fanatical",
-   "sale": "1.69",
-   "normal": "19.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=BwBySgiQDWSUWaevxrBX4Ptg5RlGSMGJHSrLWgJlmrA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
-  },
-  {
-   "title": "Joe Danger 2: The Movie",
-   "store": "Steam",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=iDT6jPYn7qH4gC%2FYq%2BLd8m5YqFiSnGBoN0o3uELzVnA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
-  },
-  {
-   "title": "Planet of Lana",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=jUbesfVFihhRZSSYuECDFLjyXWxkUNaAsBfU60K9mvA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1608230/b00c729a886eca256812f55c3c9df64cff0dde8d/capsule_231x87.jpg?t=1772728759"
-  },
-  {
-   "title": "Fell Seal: Arbiter's Mark",
-   "store": "Steam",
+   "title": "Deus Ex: Mankind Divided",
+   "store": "Epic Games Store",
    "sale": "2.99",
    "normal": "29.99",
    "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=7CGhpKOGh2iarxBhxvp%2BKeILgwHQNu05RafNX6DF3s8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/capsule_231x87.jpg?t=1789474578"
-  },
-  {
-   "title": "Metro Exodus",
-   "store": "WinGameStore",
-   "sale": "2.99",
-   "normal": "29.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Ikk%2BK6Lf60pn9xKJeKE%2BNl%2BenxYPg98jV9OstOVNFIA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1796835825"
-  },
-  {
-   "title": "Beholder",
-   "store": "GamersGate",
-   "sale": "0.84",
-   "normal": "13.99",
-   "savings": 94,
-   "url": "https://www.cheapshark.com/redirect?dealID=LCw81oZ%2FT3kSDuBhIMFkMaJ6vooJec4Kf%2FBcgtvs6xg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/475550/capsule_231x87.jpg?t=1794572346"
+   "url": "https://www.cheapshark.com/redirect?dealID=Z4e8jYg6bGMIad%2BLS9e%2FLFvnIE9R0wUUOWaPG%2BsiaZQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/96fc2a82c1820c77aae26304c62388841c2a93be/capsule_231x87.jpg?t=1780670420"
   }
  ]
 }
