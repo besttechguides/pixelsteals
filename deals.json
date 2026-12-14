@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:11Z",
+ "updated": "2026-12-14T08:17Z",
  "epic": [
   {
    "title": "Skull and Bones Deluxe Edition",
@@ -131,15 +131,6 @@
   },
   {
    "title": "BioShock",
-   "store": "GameBillet",
-   "sale": "3.88",
-   "normal": "19.99",
-   "savings": 81,
-   "url": "https://www.cheapshark.com/redirect?dealID=et8hm7BwoAPZnyJpSAAehTMKS7M1aPlbLKSZDWmUtEo%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1730172622"
-  },
-  {
-   "title": "BioShock",
    "store": "Gamesplanet",
    "sale": "3.92",
    "normal": "19.99",
@@ -184,15 +175,6 @@
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
   },
   {
-   "title": "BioShock 2",
-   "store": "GameBillet",
-   "sale": "1.80",
-   "normal": "19.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=7BKG%2FE%2B1t%2FO%2FPO6pw0wAqXmrrYtrWAODL0urj14WMdM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
-  },
-  {
    "title": "Crypt of the NecroDancer",
    "store": "GOG",
    "sale": "1.49",
@@ -202,6 +184,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/247080/dfb881e30b68473a8b1ade71bc55ca9b407c560e/capsule_231x87.jpg?t=1796342161"
   },
   {
+   "title": "WRC 9 FIA World Rally Championship",
+   "store": "Gamesplanet",
+   "sale": "2.53",
+   "normal": "29.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=X9Z%2BOl%2FZqWX8AnrmfcEy62qJHpY3IZ1YOqfhwSCo49k%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
+  },
+  {
    "title": "Aces and Adventures",
    "store": "GreenManGaming",
    "sale": "1.46",
@@ -209,15 +200,6 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=KJFxFaPvXd%2BHb6odFXX9DmLqy78TWKBmOnnv4uIpZFQ%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
-  },
-  {
-   "title": "BioShock 2",
-   "store": "Gamesplanet",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=eIC7rg3p0JS%2Fgg6Uiog7o9ICh1K3ZemzjMsUVBebTJw%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
   },
   {
    "title": "BioShock 2",
@@ -247,6 +229,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364100/2f141b70398ce62fb98c1d849a56a05267f917a7/capsule_231x87.jpg?t=1795971293"
   },
   {
+   "title": "Roguebook",
+   "store": "Gamesplanet",
+   "sale": "2.12",
+   "normal": "24.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=L4FV4e52YntZVWkpfQ35FHQ3NXKvi6J5oVfLNgP78uY%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/capsule_231x87.jpg?t=1778174412"
+  },
+  {
    "title": "SteamWorld Dig 2",
    "store": "GOG",
    "sale": "1.99",
@@ -263,6 +254,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=IU5qrbluBFU3yWJo4oQ4YIRnmFEqon4G6jAjOEa1dCA%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/capsule_231x87.jpg?t=1726132098"
+  },
+  {
+   "title": "RoboCop: Rogue City",
+   "store": "Gamesplanet",
+   "sale": "3.35",
+   "normal": "39.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=PJCvZ0WJ%2BMRIh4sbbj4exM9ANSiWJYOq9fBuDwrE7Ec%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1681430/capsule_231x87.jpg?t=1778174302"
   },
   {
    "title": "Warhammer 40,000: Mechanicus",
@@ -292,6 +292,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/91200/capsule_231x87.jpg?t=1796736965"
   },
   {
+   "title": "Mordheim: City of the Damned",
+   "store": "Gamesplanet",
+   "sale": "1.70",
+   "normal": "19.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=axAOacHIZwLPBEDczEH1qdMkzDkNj1%2BPcAxAfoL8Epw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/276810/capsule_231x87.jpg?t=1793970228"
+  },
+  {
    "title": "Frostpunk",
    "store": "GOG",
    "sale": "2.99",
@@ -308,15 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/capsule_231x87.jpg?t=1761819450"
-  },
-  {
-   "title": "Dead Space",
-   "store": "Epic Games Store",
-   "sale": "5.99",
-   "normal": "59.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=IZTv4MDBJpzBV0rpqS22LGkNKSHlCD5y4zBZoJsfts8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/capsule_231x87.jpg?t=1777396576"
   }
  ]
 }
