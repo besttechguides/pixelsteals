@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:17Z",
+ "updated": "2026-12-14T00:11Z",
  "epic": [
   {
    "title": "Skull and Bones Deluxe Edition",
@@ -157,15 +157,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
   },
   {
-   "title": "BioShock",
-   "store": "GamersGate",
-   "sale": "4.00",
-   "normal": "19.99",
-   "savings": 80,
-   "url": "https://www.cheapshark.com/redirect?dealID=DlT5IxXbqt4KI7VAOZVcrt1u%2BS9qYZQ16IY4cory4Cg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1730172622"
-  },
-  {
    "title": "Dont Stop, Girlypop!",
    "store": "GamersGate",
    "sale": "2.00",
@@ -230,15 +221,6 @@
   },
   {
    "title": "BioShock 2",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Mp%2BYJYqB2mMdRDU5AOHlz6gnIrcTMsBjboqOFek0D0k%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
-  },
-  {
-   "title": "BioShock 2",
    "store": "Steam",
    "sale": "2.00",
    "normal": "19.99",
@@ -283,6 +265,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/capsule_231x87.jpg?t=1726132098"
   },
   {
+   "title": "Warhammer 40,000: Mechanicus",
+   "store": "Gamesplanet",
+   "sale": "2.53",
+   "normal": "29.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=5M7myEfqMN%2FDHTgI3Z7W1BtwOwFb4zHx%2BgyzEKr8jhI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/capsule_231x87.jpg?t=1747933345"
+  },
+  {
    "title": "Shadow Tactics: Blades of the Shogun",
    "store": "GreenManGaming",
    "sale": "4.00",
@@ -317,6 +308,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/capsule_231x87.jpg?t=1761819450"
+  },
+  {
+   "title": "Dead Space",
+   "store": "Epic Games Store",
+   "sale": "5.99",
+   "normal": "59.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=IZTv4MDBJpzBV0rpqS22LGkNKSHlCD5y4zBZoJsfts8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/capsule_231x87.jpg?t=1777396576"
   }
  ]
 }
