@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:17Z",
+ "updated": "2026-12-16T19:09Z",
  "epic": [
   {
    "title": "Skull and Bones Deluxe Edition",
@@ -16,6 +16,13 @@
   }
  ],
  "free_other": [
+  {
+   "title": "MOLOKAUST",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+   "ends": "2026-12-20T23:59:00Z"
+  },
   {
    "title": "TTPK",
    "store": "Stove",
@@ -92,13 +99,6 @@
    "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
    "ends": null
-  },
-  {
-   "title": "Dual Chroma: Academy Carols",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-   "ends": null
   }
  ],
  "deals": [
@@ -110,6 +110,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=d%2F76kKc8wzdFvnXE2GTj0ruDps28NPqKIfIvQ4AjZ8c%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
+  },
+  {
+   "title": "Deus Ex: Human Revolution - Director's Cut",
+   "store": "DreamGame",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Y4Ig3TxogTnj2Ny%2F18X5TjWcKlzA3%2FPBuquowYHoMtI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
   },
   {
    "title": "Dont Stop, Girlypop!",
@@ -130,6 +139,42 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
   },
   {
+   "title": "Control Ultimate Edition",
+   "store": "GreenManGaming",
+   "sale": "4.00",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=X80x0vyi5g383MAq0hMHuh9QQ6KPzvODtlvX6XoePUc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_231x87.jpg?t=1781607969"
+  },
+  {
+   "title": "The Next Penelope",
+   "store": "DreamGame",
+   "sale": "1.30",
+   "normal": "12.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=oCiePoNZE7Ez4X3yPvnxaWn9TB5gIarRTaEvo4rG72Y%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332250/capsule_231x87.jpg?t=1781884634"
+  },
+  {
+   "title": "Deus Ex: Mankind Divided",
+   "store": "DreamGame",
+   "sale": "3.00",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=eFRwAzJWWdZndhRZrTQRlBWl2VKOnv7DwtOA8nCdyQI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/96fc2a82c1820c77aae26304c62388841c2a93be/capsule_231x87.jpg?t=1780670420"
+  },
+  {
+   "title": "Mindcop",
+   "store": "DreamGame",
+   "sale": "2.25",
+   "normal": "14.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=4ovZoxx%2BIJi5B%2FxT3SAupxx%2B4y%2FKwAgkh7Ex4EsBExs%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/capsule_231x87.jpg?t=1744981735"
+  },
+  {
    "title": "Destiny 2: The Final Shape",
    "store": "GreenManGaming",
    "sale": "1.66",
@@ -148,6 +193,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1796926728"
   },
   {
+   "title": "Bury me, my Love",
+   "store": "DreamGame",
+   "sale": "0.50",
+   "normal": "4.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=c5TFSCTB2oXZy3vDzOb6%2FmdBgzJ%2FsOePreOqNf4rYrw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/808090/capsule_231x87.jpg?t=1781885052"
+  },
+  {
    "title": "Mindcop",
    "store": "GreenManGaming",
    "sale": "1.85",
@@ -157,6 +211,24 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/capsule_231x87.jpg?t=1744981735"
   },
   {
+   "title": "2064: Read Only Memories",
+   "store": "DreamGame",
+   "sale": "1.00",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=W1kRouDmsIuHc4ghyZaYMwNqOgUH5U5oa3zsaeln9JU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330820/capsule_231x87.jpg?t=1779486023"
+  },
+  {
+   "title": "Fly'N",
+   "store": "DreamGame",
+   "sale": "1.00",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=J1IUF2%2F2Kjzn%2BwmENu2fxD6vl2CO9KwQrvX9sJV7Y6g%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223730/capsule_231x87.jpg?t=1753954633"
+  },
+  {
    "title": "The Next Penelope",
    "store": "IndieGala",
    "sale": "1.29",
@@ -164,6 +236,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=T34TShDWMbSgDfcqiX8prXIkeeN9%2FHq2FlIVjP1dwjY%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332250/capsule_231x87.jpg?t=1781884634"
+  },
+  {
+   "title": "Trine 4: The Nightmare Prince",
+   "store": "DreamGame",
+   "sale": "3.00",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=PkcVFM6ZJbAtFn5qEedY8FcQqYYgjvv9YAeq2FE%2BJEE%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg?t=1793616299"
   },
   {
    "title": "The Next Penelope",
@@ -184,6 +265,51 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
+   "title": "Shadowgrounds Survivor",
+   "store": "DreamGame",
+   "sale": "1.00",
+   "normal": "9.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Pj6n%2FssMnsLNzLetlW6fY7XgdwXKtvUNZqOap%2FWYfeo%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11200/capsule_231x87.jpg?t=1725011465"
+  },
+  {
+   "title": "Impulsion",
+   "store": "DreamGame",
+   "sale": "1.30",
+   "normal": "12.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Pf5FTHE6vWLrmx1D24cPGvNSjsOiEBwy8wS9itYxS%2Fg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/811270/capsule_231x87.jpg?t=1722517971"
+  },
+  {
+   "title": "Anarcute",
+   "store": "DreamGame",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=JnAZNDOTmAeMgXIf9N9ZCPrvNahwFW2XK26XzdCg1eE%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/390720/capsule_231x87.jpg?t=1781884646"
+  },
+  {
+   "title": "Wanderlust Travel Stories",
+   "store": "DreamGame",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=8iRAirgtTjiW6rBmADEnZBos3xNA%2B8Rk6%2F7qur%2FgZug%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1051410/capsule_231x87.jpg?t=1724948951"
+  },
+  {
+   "title": "Splasher",
+   "store": "DreamGame",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=%2Fc76ZWPK9OE1bmVRwljXsaHwmLkB2G5xwuYXbgyk00M%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/446840/capsule_231x87.jpg?t=1656581950"
+  },
+  {
    "title": "BioShock",
    "store": "Gamesplanet",
    "sale": "3.92",
@@ -191,132 +317,6 @@
    "savings": 80,
    "url": "https://www.cheapshark.com/redirect?dealID=sih7CO1qZ1vUrVB%2BuKVccW82zOPd37fOjCi07Y5ip4k%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1730172622"
-  },
-  {
-   "title": "Dont Stop, Girlypop!",
-   "store": "Gamesplanet",
-   "sale": "1.88",
-   "normal": "19.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=msu0%2BanMJrKmgos%2B7EdlTPNxEOdWKD2pDlBlwFeKzJ0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
-  },
-  {
-   "title": "Bury me, my Love",
-   "store": "GreenManGaming",
-   "sale": "0.41",
-   "normal": "4.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=v4gO4eU%2B6N3DpAZkKKLFefbciwGDULVy0dorOzsgxJg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/808090/capsule_231x87.jpg?t=1781885052"
-  },
-  {
-   "title": "This War of Mine",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=9SmMh7Ht%2FEZvHMlMgrqRnQeGZCeIgThhOqSBjK0J6Xs%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282070/2d8bb6908a236a5b129a2445dcc1cab37d0f7a47/capsule_231x87.jpg?t=1796731052"
-  },
-  {
-   "title": "Fly'N",
-   "store": "IndieGala",
-   "sale": "0.99",
-   "normal": "9.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Fhxe9lS5kGTsUdIFiIFDdLFCT2X0MtY9q0o6%2F1vnnt8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223730/capsule_231x87.jpg?t=1753954633"
-  },
-  {
-   "title": "2064: Read Only Memories",
-   "store": "IndieGala",
-   "sale": "0.99",
-   "normal": "9.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=0rqjtMDIX%2F6RTdANEZ1sf7cb39lZSv6QOt2R49qo8jQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/330820/capsule_231x87.jpg?t=1779486023"
-  },
-  {
-   "title": "Fly'N",
-   "store": "GreenManGaming",
-   "sale": "0.82",
-   "normal": "9.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=H8osCJy9%2B6RIIyZX4KZZvs4ytNCsMgfLS%2ByrGXJiEVg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223730/capsule_231x87.jpg?t=1753954633"
-  },
-  {
-   "title": "Trine 4: The Nightmare Prince",
-   "store": "GreenManGaming",
-   "sale": "2.46",
-   "normal": "29.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=wRj94TzdcbMcU0yGIROKKgaxKuiChM4gyQrc0IQMQLs%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg?t=1793616299"
-  },
-  {
-   "title": "Prince of Persia: The Sands of Time",
-   "store": "GreenManGaming",
-   "sale": "1.74",
-   "normal": "9.99",
-   "savings": 83,
-   "url": "https://www.cheapshark.com/redirect?dealID=CFrw5B3mIh%2BW5ql8PovkGKoVU1sQ2XnsgJe6e1yy%2B60%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13600/capsule_231x87.jpg?t=1720535333"
-  },
-  {
-   "title": "Dont Stop, Girlypop!",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Ykakzsdhian9XVN%2Br3OCAVoXF6jedTZqM99kQuslB%2F8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
-  },
-  {
-   "title": "Tom Clancy's Splinter Cell Chaos Theory",
-   "store": "GreenManGaming",
-   "sale": "2.18",
-   "normal": "9.99",
-   "savings": 78,
-   "url": "https://www.cheapshark.com/redirect?dealID=UnAdGkwkZrNFqq5gId9TTXvDXo%2Fnfe9gDk%2FOutUG830%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13570/capsule_231x87.jpg?t=1764776065"
-  },
-  {
-   "title": "Destiny 2: The Witch Queen",
-   "store": "GreenManGaming",
-   "sale": "1.66",
-   "normal": "19.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=QZfYsy910uPsoXaQTF654pgEDbQ%2BMP5FVcg8LEsbfAY%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
-  },
-  {
-   "title": "Destiny 2: The Final Shape",
-   "store": "Epic Games Store",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=KbnBFxdKXWYbNjWhGTa9j5Pn7e4glbvnY99hz%2BL721c%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
-  },
-  {
-   "title": "This Way Madness Lies",
-   "store": "GreenManGaming",
-   "sale": "1.23",
-   "normal": "9.99",
-   "savings": 88,
-   "url": "https://www.cheapshark.com/redirect?dealID=d%2B%2BmN8AdgJMZtGGWm4AMopk1smSNcwUllKqwiQPX7F8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1318970/capsule_231x87.jpg?t=1678762520"
-  },
-  {
-   "title": "The Forgotten City",
-   "store": "GreenManGaming",
-   "sale": "3.08",
-   "normal": "24.99",
-   "savings": 88,
-   "url": "https://www.cheapshark.com/redirect?dealID=z%2BIPjUbt%2B%2BpJJfcOmSaLMzl6N94Yu%2FA5Xd7v%2FT7TRyE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/874260/capsule_231x87.jpg?t=1769440598"
   }
  ]
 }
