@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:57Z",
+ "updated": "2026-12-16T08:17Z",
  "epic": [
   {
    "title": "Skull and Bones Deluxe Edition",
@@ -139,6 +139,15 @@
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
   },
   {
+   "title": "BioShock (2007)",
+   "store": "Steam",
+   "sale": "3.99",
+   "normal": "19.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=LrE7sfHWmMC65Laez7HJMar56CAhxH3LxY6%2FLOeMhQw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1796926728"
+  },
+  {
    "title": "Mindcop",
    "store": "GreenManGaming",
    "sale": "1.85",
@@ -247,15 +256,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg?t=1793616299"
   },
   {
-   "title": "Dont Stop, Girlypop!",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Ykakzsdhian9XVN%2Br3OCAVoXF6jedTZqM99kQuslB%2F8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
-  },
-  {
    "title": "Prince of Persia: The Sands of Time",
    "store": "GreenManGaming",
    "sale": "1.74",
@@ -263,6 +263,15 @@
    "savings": 83,
    "url": "https://www.cheapshark.com/redirect?dealID=CFrw5B3mIh%2BW5ql8PovkGKoVU1sQ2XnsgJe6e1yy%2B60%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/13600/capsule_231x87.jpg?t=1720535333"
+  },
+  {
+   "title": "Dont Stop, Girlypop!",
+   "store": "GamersGate",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Ykakzsdhian9XVN%2Br3OCAVoXF6jedTZqM99kQuslB%2F8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
   },
   {
    "title": "Tom Clancy's Splinter Cell Chaos Theory",
@@ -308,15 +317,6 @@
    "savings": 88,
    "url": "https://www.cheapshark.com/redirect?dealID=z%2BIPjUbt%2B%2BpJJfcOmSaLMzl6N94Yu%2FA5Xd7v%2FT7TRyE%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/874260/capsule_231x87.jpg?t=1769440598"
-  },
-  {
-   "title": "Shadowgrounds Survivor",
-   "store": "GreenManGaming",
-   "sale": "0.82",
-   "normal": "9.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=UwY07Nnn0bw7ckk3zz%2FZAvyt%2BMD8Irg8xG%2BvlC5W%2Bg4%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/11200/capsule_231x87.jpg?t=1725011465"
   }
  ]
 }
