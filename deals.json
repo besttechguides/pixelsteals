@@ -1,19 +1,14 @@
 {
- "updated": "2026-12-17T15:24Z",
+ "updated": "2026-12-17T19:44Z",
  "epic": [
   {
-   "title": "Skull and Bones Deluxe Edition",
-   "ends": "2026-12-17T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/skull-and-bones--deluxe-edition",
-   "img": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
+   "title": "My Time at Sandrock",
+   "ends": "2026-12-18T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/my-time-at-sandrock",
+   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
   }
  ],
  "epic_upcoming": [
-  {
-   "title": "My Time at Sandrock",
-   "starts": "2026-12-17T16:00:00.000Z",
-   "ends": "2026-12-18T16:00:00.000Z"
-  },
   {
    "title": "Mystery Game 3 - Holiday Sale 2026",
    "starts": "2026-12-18T16:00:00.000Z",
@@ -162,6 +157,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
   },
   {
+   "title": "Divinity: Original Sin - Enhanced Edition",
+   "store": "GOG",
+   "sale": "5.99",
+   "normal": "39.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
+  },
+  {
    "title": "BioShock 2",
    "store": "GameBillet",
    "sale": "1.65",
@@ -178,6 +182,15 @@
    "savings": 80,
    "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
+   "title": "Destiny 2: The Final Shape",
+   "store": "IndieGala",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=jo1ZFkiEE6osSnRafvaZyIiGDEZKTCeu3EG4QOeN4ks%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
   },
   {
    "title": "Destiny 2: The Final Shape",
@@ -234,6 +247,24 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354"
   },
   {
+   "title": "Injustice 2",
+   "store": "GameBillet",
+   "sale": "4.11",
+   "normal": "49.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=5qNQBU%2FSeUAniebtVwrJzhQeQdlc0kyRTcV7UJSqKUk%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/capsule_231x87.jpg?t=1793829728"
+  },
+  {
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "store": "GameBillet",
+   "sale": "3.15",
+   "normal": "39.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
+  },
+  {
    "title": "Disco Elysium - The Final Cut",
    "store": "Gamesplanet",
    "sale": "9.47",
@@ -249,6 +280,15 @@
    "normal": "19.99",
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=pyXJv71EhJ05B7rP14XIRuCZksZqgASKbiOFWhaz9iQ%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
+  },
+  {
+   "title": "Destiny 2: The Witch Queen",
+   "store": "IndieGala",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=4UiLWLotenuVeHyWA2t0YBxvZtpRN704nkuAJMXebPk%3D",
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
   },
   {
@@ -277,51 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=qkqi%2FKUR0O4hCqrILwTKcR8xS9Q8GXjHhd%2BtoV0w8qE%3D",
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
-  },
-  {
-   "title": "Aces and Adventures",
-   "store": "Gamesplanet",
-   "sale": "1.78",
-   "normal": "19.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=1K30JGQpAvM0cccJhAkjBfmPqwYybDGuksV4Ui2RIF0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
-  },
-  {
-   "title": "Destiny 2: Shadowkeep",
-   "store": "GameBillet",
-   "sale": "0.86",
-   "normal": "19.99",
-   "savings": 96,
-   "url": "https://www.cheapshark.com/redirect?dealID=O%2Blo1LaJDBY6AG2uTU2turEt2s6wp1aBttde%2B8COtlw%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-shadowkeep/cover-180-1cf22f.jpg"
-  },
-  {
-   "title": "Joe Danger 2: The Movie",
-   "store": "GameBillet",
-   "sale": "1.13",
-   "normal": "14.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=V5ZXzLwey%2F7XsvJF%2Bj6W6p2u06my42zmVrgE6RKFPAM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
-  },
-  {
-   "title": "GUILTY GEAR Xrd -SIGN-",
-   "store": "GameBillet",
-   "sale": "2.66",
-   "normal": "29.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=Quc7hLS1e%2B0Zwsz0lx2e0ovkBhkBX2mzTJAdO%2FA271k%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
-  },
-  {
-   "title": "Disco Elysium - The Final Cut",
-   "store": "GamersGate",
-   "sale": "10.00",
-   "normal": "39.99",
-   "savings": 75,
-   "url": "https://www.cheapshark.com/redirect?dealID=qC4WrLpAECdOAkMdFbFR6v1enxAovFyS9bUIR41KGmQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   }
  ]
 }
