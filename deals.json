@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:17Z",
+ "updated": "2026-12-17T15:24Z",
  "epic": [
   {
    "title": "Skull and Bones Deluxe Edition",
@@ -10,9 +10,14 @@
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 2 - Holiday Sale 2026",
+   "title": "My Time at Sandrock",
    "starts": "2026-12-17T16:00:00.000Z",
    "ends": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "title": "Mystery Game 3 - Holiday Sale 2026",
+   "starts": "2026-12-18T16:00:00.000Z",
+   "ends": "2026-12-19T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -112,13 +117,40 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
   },
   {
+   "title": "Destiny 2: The Final Shape",
+   "store": "GameBillet",
+   "sale": "1.62",
+   "normal": "49.99",
+   "savings": 97,
+   "url": "https://www.cheapshark.com/redirect?dealID=p2AOvB6%2Fr6U%2BXzz3L2Lbna4ncaHDcU9vV%2BS6gPtMHuI%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
+  },
+  {
+   "title": "BioShock",
+   "store": "GameBillet",
+   "sale": "3.35",
+   "normal": "19.99",
+   "savings": 83,
+   "url": "https://www.cheapshark.com/redirect?dealID=et8hm7BwoAPZnyJpSAAehTMKS7M1aPlbLKSZDWmUtEo%3D",
+   "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
+  },
+  {
+   "title": "Destiny 2: The Witch Queen",
+   "store": "GameBillet",
+   "sale": "1.62",
+   "normal": "29.99",
+   "savings": 95,
+   "url": "https://www.cheapshark.com/redirect?dealID=y0G2NjENED%2B%2BgaHpesSEJdnwsEBa7GuVx6nOa0bHBs8%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
+  },
+  {
    "title": "BioShock",
    "store": "GamersGate",
    "sale": "4.00",
    "normal": "19.99",
    "savings": 80,
    "url": "https://www.cheapshark.com/redirect?dealID=DlT5IxXbqt4KI7VAOZVcrt1u%2BS9qYZQ16IY4cory4Cg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1730172622"
+   "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
   },
   {
    "title": "Deus Ex: Human Revolution - Director's Cut",
@@ -128,6 +160,24 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=Y4Ig3TxogTnj2Ny%2F18X5TjWcKlzA3%2FPBuquowYHoMtI%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
+  },
+  {
+   "title": "BioShock 2",
+   "store": "GameBillet",
+   "sale": "1.65",
+   "normal": "19.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=7BKG%2FE%2B1t%2FO%2FPO6pw0wAqXmrrYtrWAODL0urj14WMdM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
+  },
+  {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "IndieGala",
+   "sale": "8.18",
+   "normal": "39.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
    "title": "Destiny 2: The Final Shape",
@@ -158,6 +208,24 @@
   },
   {
    "title": "Sid Meiers Civilization VI",
+   "store": "GameBillet",
+   "sale": "5.05",
+   "normal": "59.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354"
+  },
+  {
+   "title": "Valfaris",
+   "store": "GameBillet",
+   "sale": "2.18",
+   "normal": "24.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818"
+  },
+  {
+   "title": "Sid Meiers Civilization VI",
    "store": "Gamesplanet",
    "sale": "5.77",
    "normal": "59.99",
@@ -182,6 +250,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=pyXJv71EhJ05B7rP14XIRuCZksZqgASKbiOFWhaz9iQ%3D",
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
+  },
+  {
+   "title": "Sid Meiers Civilization VI",
+   "store": "GreenManGaming",
+   "sale": "6.00",
+   "normal": "59.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=IVz1ISLafRz22ShQTBwlcHsYMiqp4CQr1d5LcQXicTo%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354"
   },
   {
    "title": "Sid Meiers Civilization VI",
@@ -211,6 +288,33 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
   },
   {
+   "title": "Destiny 2: Shadowkeep",
+   "store": "GameBillet",
+   "sale": "0.86",
+   "normal": "19.99",
+   "savings": 96,
+   "url": "https://www.cheapshark.com/redirect?dealID=O%2Blo1LaJDBY6AG2uTU2turEt2s6wp1aBttde%2B8COtlw%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-shadowkeep/cover-180-1cf22f.jpg"
+  },
+  {
+   "title": "Joe Danger 2: The Movie",
+   "store": "GameBillet",
+   "sale": "1.13",
+   "normal": "14.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=V5ZXzLwey%2F7XsvJF%2Bj6W6p2u06my42zmVrgE6RKFPAM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
+  },
+  {
+   "title": "GUILTY GEAR Xrd -SIGN-",
+   "store": "GameBillet",
+   "sale": "2.66",
+   "normal": "29.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=Quc7hLS1e%2B0Zwsz0lx2e0ovkBhkBX2mzTJAdO%2FA271k%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
+  },
+  {
    "title": "Disco Elysium - The Final Cut",
    "store": "GamersGate",
    "sale": "10.00",
@@ -218,105 +322,6 @@
    "savings": 75,
    "url": "https://www.cheapshark.com/redirect?dealID=qC4WrLpAECdOAkMdFbFR6v1enxAovFyS9bUIR41KGmQ%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
-  },
-  {
-   "title": "Dont Stop, Girlypop!",
-   "store": "GameBillet",
-   "sale": "1.65",
-   "normal": "19.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=4TB%2FNlmgfAW%2F82vNFihbz3H92Ax7dZB5yBV4dXbaaw8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
-  },
-  {
-   "title": "Injustice 2",
-   "store": "WinGameStore",
-   "sale": "4.99",
-   "normal": "49.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=v49k4%2BVWfXzAzDX%2B6DxeSv%2FJPd%2BKGaFnLf%2BRXRRh15I%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/capsule_231x87.jpg?t=1793829728"
-  },
-  {
-   "title": "Aces and Adventures",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=UXkH5ywHsbV2t0OIul169mSolvZAlbsUnDn7l%2F2VptY%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
-  },
-  {
-   "title": "GUILTY GEAR Xrd -SIGN-",
-   "store": "Gamesplanet",
-   "sale": "2.95",
-   "normal": "29.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=GIz%2BF0w44YnbzPojUiQ1yvF%2F%2Bnn9GONVxyHHYxgcJCI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
-  },
-  {
-   "title": "Mortal Kombat 11 Ultimate",
-   "store": "GamersGate",
-   "sale": "9.00",
-   "normal": "59.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=cXykklbia0CGeK3o2p7LaMayjx8xAwPfNzMfIzF1xMA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573"
-  },
-  {
-   "title": "Joe Danger 2: The Movie",
-   "store": "Gamesplanet",
-   "sale": "1.35",
-   "normal": "14.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=wXu0pRdf5tfJsEM3z3%2ByuY5ConELwazXx1BewlVmqSU%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
-  },
-  {
-   "title": "GUILTY GEAR Xrd -SIGN-",
-   "store": "GamersGate",
-   "sale": "3.00",
-   "normal": "29.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=zwtv872VT8c2LbN6FC9maOG973BVr%2FUyE%2FxjEbaPNK0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
-  },
-  {
-   "title": "Dont Stop, Girlypop!",
-   "store": "IndieGala",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=U6%2FmzYxisz6oDuhlbCFkfm%2FhgbB9VCxwBAOU%2FYQhdWY%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2610650/57a9f10795c7e7c439c8bc57c3bddcdfa91d9bbc/capsule_231x87.jpg?t=1789141970"
-  },
-  {
-   "title": "Joe Danger 2: The Movie",
-   "store": "WinGameStore",
-   "sale": "1.49",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=QnI79INhhm9MhS53%2FNxMNfNg8JM3elW4u1MH5W9VnTg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
-  },
-  {
-   "title": "Prison Architect",
-   "store": "GamersGate",
-   "sale": "3.00",
-   "normal": "29.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=cTKB0EKQf6mopp7dbPckF2nK6vahVtfmnWxu34p23G4%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/capsule_231x87.jpg?t=1759221867"
-  },
-  {
-   "title": "Joe Danger 2: The Movie",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=B0ejVy1cY3y74eUICxyYs7QS%2Fe75GVAOPw2e44TcWrE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242110/capsule_231x87.jpg?t=1727078711"
   }
  ]
 }
