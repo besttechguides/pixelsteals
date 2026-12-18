@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:32Z",
+ "updated": "2026-12-18T08:17Z",
  "epic": [
   {
    "title": "My Time at Sandrock",
@@ -112,6 +112,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
   },
   {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "Steam",
+   "sale": "3.99",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
    "title": "Destiny 2: The Final Shape",
    "store": "GameBillet",
    "sale": "1.62",
@@ -121,6 +130,24 @@
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
   },
   {
+   "title": "Divinity: Original Sin - Enhanced Edition",
+   "store": "Steam",
+   "sale": "3.99",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
+  },
+  {
+   "title": "Battlefield 3",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "39.99",
+   "savings": 95,
+   "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238820/capsule_231x87.jpg?t=1777326004"
+  },
+  {
    "title": "BioShock",
    "store": "GameBillet",
    "sale": "3.35",
@@ -128,6 +155,60 @@
    "savings": 83,
    "url": "https://www.cheapshark.com/redirect?dealID=et8hm7BwoAPZnyJpSAAehTMKS7M1aPlbLKSZDWmUtEo%3D",
    "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
+  },
+  {
+   "title": "Half-Life",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "9.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=G%2BXAA0GGjaN4wXzRSpEpKtspbGp%2Bz3TJoNnhJI72Bug%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/25bee0c9572a4f0dc4de6c773c54d067a4204760/capsule_231x87.jpg?t=1745368462"
+  },
+  {
+   "title": "Against the Storm",
+   "store": "Steam",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_231x87.jpg?t=1797516394"
+  },
+  {
+   "title": "Battlefield 1",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "39.99",
+   "savings": 95,
+   "url": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/capsule_231x87.jpg?t=1777324289"
+  },
+  {
+   "title": "Deus Ex: Human Revolution - Director's Cut",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=HhzMJAgQYGZ%2B%2BFPpBG%2BRFcuUQZJO3KXvlnyYYGwGUfU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
+  },
+  {
+   "title": "Half-Life 2",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "9.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=Vz5eZMF1sKvs02I4cuEgrGnmM1r%2BkWHig0YMa0lJ0vM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/951c6aca52bf32d7c95e9f8b3c04fa95e9a735ea/capsule_231x87.jpg?t=1745368545"
+  },
+  {
+   "title": "Metro 2033 Redux",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167"
   },
   {
    "title": "Destiny 2: The Witch Queen",
@@ -157,6 +238,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
   },
   {
+   "title": "Sid Meier's Civilization V",
+   "store": "Steam",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=SGRhfWxOc7YoCvRw4DGIk%2F5CkMJePGm9uhnbY8lh7rg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/5dd4fc8fbc4178db8666e79b22df07858b645e46/capsule_231x87.jpg?t=1797468685"
+  },
+  {
    "title": "Divinity: Original Sin - Enhanced Edition",
    "store": "GOG",
    "sale": "5.99",
@@ -184,6 +274,33 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
+   "title": "Portal 2",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "9.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=rwQ2JCEr5NOySyBsAj6fyPuZg4qMlh9w67U%2BmM6b2VE%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/bd23943dcd0280aa2cdc066e2f86d2185cfd4cce/capsule_231x87.jpg?t=1790187113"
+  },
+  {
+   "title": "Borderlands 2",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=y9vH5Xf2O3lmQzX8IprLnYJ8PT7C2MafD4gPIMz7y%2Fs%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/capsule_231x87.jpg?t=1795638461"
+  },
+  {
+   "title": "Cruelty Squad",
+   "store": "Steam",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=z7QIDb1gN5GCKZ%2FoJN88DNqeGqnf7r1J4XQ0tT6q1zY%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388770/capsule_231x87.jpg?t=1740330233"
+  },
+  {
    "title": "Destiny 2: The Final Shape",
    "store": "IndieGala",
    "sale": "1.99",
@@ -200,123 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=GdFqoOIz7vFaQwfhPv4mGus8aNzK96Wp3dl8Qum2UE0%3D",
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
-  },
-  {
-   "title": "Destiny 2: The Final Shape",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=tK4MPuEZkf88dMzBD%2BDTj3f3%2B8yEEteuv8c2lCskWRg%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
-  },
-  {
-   "title": "BioShock 2",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Mp%2BYJYqB2mMdRDU5AOHlz6gnIrcTMsBjboqOFek0D0k%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
-  },
-  {
-   "title": "Sid Meiers Civilization VI",
-   "store": "GameBillet",
-   "sale": "5.05",
-   "normal": "59.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=%2FcSarHtc28W00%2BabB0nYX%2FE%2FrJHBTa8OsaXqrAa9208%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354"
-  },
-  {
-   "title": "Valfaris",
-   "store": "GameBillet",
-   "sale": "2.18",
-   "normal": "24.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=LXe4uapQAx5GqnsW7vWLjyulbBXOYWB8f8uD6ebIMN8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/capsule_231x87.jpg?t=1738686818"
-  },
-  {
-   "title": "Sid Meiers Civilization VI",
-   "store": "Gamesplanet",
-   "sale": "5.77",
-   "normal": "59.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=w%2B5ojedM7X0TvzRbvuxsC%2FYfJqXI2J8yH%2FwEhXlSDRg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354"
-  },
-  {
-   "title": "Injustice 2",
-   "store": "GameBillet",
-   "sale": "4.11",
-   "normal": "49.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=5qNQBU%2FSeUAniebtVwrJzhQeQdlc0kyRTcV7UJSqKUk%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/capsule_231x87.jpg?t=1793829728"
-  },
-  {
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "store": "GameBillet",
-   "sale": "3.15",
-   "normal": "39.99",
-   "savings": 92,
-   "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
-  },
-  {
-   "title": "Disco Elysium - The Final Cut",
-   "store": "Gamesplanet",
-   "sale": "9.47",
-   "normal": "39.99",
-   "savings": 76,
-   "url": "https://www.cheapshark.com/redirect?dealID=AUvSqG%2BjgjZBM4JGg0dEDho7mk8Sxn2CpCvml8OEW40%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
-  },
-  {
-   "title": "Destiny 2: The Witch Queen",
-   "store": "Gamesplanet",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=pyXJv71EhJ05B7rP14XIRuCZksZqgASKbiOFWhaz9iQ%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
-  },
-  {
-   "title": "Destiny 2: The Witch Queen",
-   "store": "IndieGala",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=4UiLWLotenuVeHyWA2t0YBxvZtpRN704nkuAJMXebPk%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
-  },
-  {
-   "title": "Sid Meiers Civilization VI",
-   "store": "GreenManGaming",
-   "sale": "6.00",
-   "normal": "59.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=IVz1ISLafRz22ShQTBwlcHsYMiqp4CQr1d5LcQXicTo%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354"
-  },
-  {
-   "title": "Sid Meiers Civilization VI",
-   "store": "GamersGate",
-   "sale": "6.00",
-   "normal": "59.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=ckx0u2bxCeKbtaweJyEGoXjAnjp9XAYGtAj83Pb6w4s%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354"
-  },
-  {
-   "title": "Destiny 2: The Witch Queen",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=qkqi%2FKUR0O4hCqrILwTKcR8xS9Q8GXjHhd%2BtoV0w8qE%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
   }
  ]
 }
