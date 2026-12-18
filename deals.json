@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:17Z",
+ "updated": "2026-12-18T15:23Z",
  "epic": [
   {
    "title": "My Time at Sandrock",
@@ -10,9 +10,14 @@
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 3 - Holiday Sale 2026",
+   "title": "PlateUp!",
    "starts": "2026-12-18T16:00:00.000Z",
    "ends": "2026-12-19T16:00:00.000Z"
+  },
+  {
+   "title": "Mystery Game 4 - Holiday Sale 2026",
+   "starts": "2026-12-19T16:00:00.000Z",
+   "ends": "2026-12-20T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -22,6 +27,13 @@
    "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
    "ends": "2026-12-20T23:59:00Z"
+  },
+  {
+   "title": "Circle Empires",
+   "store": "GOG",
+   "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+   "ends": "2026-12-21T23:59:00Z"
   },
   {
    "title": "TTPK",
@@ -91,13 +103,6 @@
    "store": "IndieGala",
    "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
-   "ends": null
-  },
-  {
-   "title": "GigaBash",
-   "store": "Stove",
-   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
    "ends": null
   }
  ],
