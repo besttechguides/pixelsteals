@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:17Z",
+ "updated": "2026-12-19T14:43Z",
  "epic": [
   {
    "title": "PlateUp!",
@@ -247,6 +247,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167"
   },
   {
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "store": "GameBillet",
+   "sale": "2.85",
+   "normal": "39.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
+  },
+  {
    "title": "Destiny 2: The Witch Queen",
    "store": "GameBillet",
    "sale": "1.62",
@@ -308,15 +317,6 @@
    "savings": 92,
    "url": "https://www.cheapshark.com/redirect?dealID=7BKG%2FE%2B1t%2FO%2FPO6pw0wAqXmrrYtrWAODL0urj14WMdM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
-  },
-  {
-   "title": "Disco Elysium - The Final Cut",
-   "store": "IndieGala",
-   "sale": "8.18",
-   "normal": "39.99",
-   "savings": 80,
-   "url": "https://www.cheapshark.com/redirect?dealID=3Y%2Fp3MbsSuCo%2FLOFoOL7cnlYwZl1qBKQCMsAaqZHRl8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   }
  ]
 }
