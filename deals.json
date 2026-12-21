@@ -1,35 +1,21 @@
 {
- "updated": "2026-12-20T14:53Z",
+ "updated": "2026-12-21T08:17Z",
  "epic": [
   {
-   "title": "1000xRESIST",
-   "ends": "2026-12-20T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/1000xresist-fd0537",
-   "img": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg"
+   "title": "Graveyard Keeper",
+   "ends": "2026-12-21T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/graveyard-keeper-fa5116",
+   "img": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 5 - Holiday Sale 2026",
-   "starts": "2026-12-20T16:00:00.000Z",
-   "ends": "2026-12-21T16:00:00.000Z"
+   "title": "Mystery Game 6 - Holiday Sale 2026",
+   "starts": "2026-12-21T16:00:00.000Z",
+   "ends": "2026-12-22T16:00:00.000Z"
   }
  ],
  "free_other": [
-  {
-   "title": "Vampire Party",
-   "store": "Steam",
-   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-   "ends": "2026-12-20T23:59:00Z"
-  },
-  {
-   "title": "MOLOKAUST",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
-   "ends": "2026-12-20T23:59:00Z"
-  },
   {
    "title": "Circle Empires",
    "store": "GOG",
@@ -99,6 +85,20 @@
    "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
    "ends": null
+  },
+  {
+   "title": "Battle Ram",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
+   "ends": null
+  },
+  {
+   "title": "Leaper",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
+   "ends": null
   }
  ],
  "deals": [
@@ -110,15 +110,6 @@
    "savings": 44,
    "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796709170"
-  },
-  {
-   "title": "1000xRESIST",
-   "store": "Epic Games Store",
-   "sale": "0.00",
-   "normal": "19.99",
-   "savings": 100,
-   "url": "https://www.cheapshark.com/redirect?dealID=%2FQxRH5BHPt6qahAr1o9be5IlmAMePjUmniWTDTAU81U%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1675830/b81cf765f762c10fd2f2e616a9d92b212ebe8d08/capsule_231x87.jpg?t=1795802669"
   },
   {
    "title": "EA SPORTS PGA TOUR",
@@ -238,6 +229,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
   },
   {
+   "title": "Mindcop",
+   "store": "Gamesplanet",
+   "sale": "1.91",
+   "normal": "14.99",
+   "savings": 87,
+   "url": "https://www.cheapshark.com/redirect?dealID=oNO9CD%2BbeCMdJ4%2FQLeNDD%2FXBk2gVWb6dJbj3Ca21TiA%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/capsule_231x87.jpg?t=1744981735"
+  },
+  {
    "title": "Half-Life 2",
    "store": "Steam",
    "sale": "1.99",
@@ -245,6 +245,24 @@
    "savings": 80,
    "url": "https://www.cheapshark.com/redirect?dealID=Vz5eZMF1sKvs02I4cuEgrGnmM1r%2BkWHig0YMa0lJ0vM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/951c6aca52bf32d7c95e9f8b3c04fa95e9a735ea/capsule_231x87.jpg?t=1745368545"
+  },
+  {
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "store": "GamersGate",
+   "sale": "4.00",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=PVRg%2FyHCMCE6vB37NrqoNsATrSJsc6bxNRAgzv8W72E%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
+  },
+  {
+   "title": "The Next Penelope",
+   "store": "Gamesplanet",
+   "sale": "1.16",
+   "normal": "12.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=UcN3Ob27BNr%2FfGLh%2Buhd8tNyh5DW%2BrZs%2BHecbjrANQs%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332250/capsule_231x87.jpg?t=1781884634"
   },
   {
    "title": "Metro 2033 Redux",
@@ -299,24 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=SGRhfWxOc7YoCvRw4DGIk%2F5CkMJePGm9uhnbY8lh7rg%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/5dd4fc8fbc4178db8666e79b22df07858b645e46/capsule_231x87.jpg?t=1797629701"
-  },
-  {
-   "title": "Divinity: Original Sin - Enhanced Edition",
-   "store": "GOG",
-   "sale": "5.99",
-   "normal": "39.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=jwdaiSvD5t2xWwSWXlsejGLf56BiKCLJ8ZouICVKDzY%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
-  },
-  {
-   "title": "BioShock 2",
-   "store": "IndieGala",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=f7KQ%2BTIaltO%2F0V6EkxudAzwfbw5dzJ7nrPXmW2cc5JM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904"
   }
  ]
 }
