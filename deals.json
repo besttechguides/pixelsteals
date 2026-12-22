@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T08:17Z",
+ "updated": "2026-12-22T16:13Z",
  "epic": [
   {
-   "title": "Demonic Mahjong",
-   "ends": "2026-12-22T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/demonic-mahjong-b2778d",
-   "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png"
+   "title": "Dungeon Clawler",
+   "ends": "2026-12-23T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/dungeon-clawler-e9f16f",
+   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 7 - Holiday Sale 2026",
-   "starts": "2026-12-22T16:00:00.000Z",
-   "ends": "2026-12-23T16:00:00.000Z"
+   "title": "Mystery Game 8 - Holiday Sale 2026",
+   "starts": "2026-12-23T16:00:00.000Z",
+   "ends": "2026-12-24T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -130,6 +130,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
+   "title": "Deus Ex: Human Revolution - Director's Cut",
+   "store": "WinGameStore",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
+  },
+  {
    "title": "Destiny 2: The Final Shape",
    "store": "GameBillet",
    "sale": "1.62",
@@ -202,6 +211,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/capsule_231x87.jpg?t=1777324289"
   },
   {
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "store": "WinGameStore",
+   "sale": "3.99",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
+  },
+  {
    "title": "Rhell: Warped Worlds and Troubled Times",
    "store": "Steam",
    "sale": "7.36",
@@ -247,6 +265,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/951c6aca52bf32d7c95e9f8b3c04fa95e9a735ea/capsule_231x87.jpg?t=1745368545"
   },
   {
+   "title": "Deus Ex: Mankind Divided",
+   "store": "WinGameStore",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=pLfGrv6mjaR7UOkc8UjfGhMrlaGLQEYkdnDUsQjhp68%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/96fc2a82c1820c77aae26304c62388841c2a93be/capsule_231x87.jpg?t=1780670420"
+  },
+  {
    "title": "Atari 50: The Anniversary Celebration",
    "store": "WinGameStore",
    "sale": "2.99",
@@ -290,33 +317,6 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
-  },
-  {
-   "title": "The Making of Karateka",
-   "store": "WinGameStore",
-   "sale": "3.39",
-   "normal": "19.99",
-   "savings": 83,
-   "url": "https://www.cheapshark.com/redirect?dealID=gqQTXIZc%2FVPxvwnhrGs%2BD5F4Tt2kHgXg7khrGi9rb4I%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1163060/capsule_231x87.jpg?t=1773073858"
-  },
-  {
-   "title": "Destiny 2: The Witch Queen",
-   "store": "GameBillet",
-   "sale": "1.62",
-   "normal": "29.99",
-   "savings": 95,
-   "url": "https://www.cheapshark.com/redirect?dealID=y0G2NjENED%2B%2BgaHpesSEJdnwsEBa7GuVx6nOa0bHBs8%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-witch-queen/cover-180-76a978.jpg"
-  },
-  {
-   "title": "BioShock",
-   "store": "GamersGate",
-   "sale": "4.00",
-   "normal": "19.99",
-   "savings": 80,
-   "url": "https://www.cheapshark.com/redirect?dealID=DlT5IxXbqt4KI7VAOZVcrt1u%2BS9qYZQ16IY4cory4Cg%3D",
-   "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
   }
  ]
 }
