@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:13Z",
+ "updated": "2026-12-23T08:17Z",
  "epic": [
   {
    "title": "Dungeon Clawler",
@@ -17,13 +17,6 @@
  ],
  "free_other": [
   {
-   "title": "TTPK",
-   "store": "Stove",
-   "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
-   "ends": "2026-12-22T23:59:00Z"
-  },
-  {
    "title": "Rulebound",
    "store": "itch.io",
    "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
@@ -36,13 +29,6 @@
    "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
    "img": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
    "ends": "2027-01-05T23:59:59Z"
-  },
-  {
-   "title": "Bebok Invasion",
-   "store": "Xbox",
-   "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
-   "ends": null
   },
   {
    "title": "Mysterious House",
@@ -99,6 +85,13 @@
    "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
    "ends": null
+  },
+  {
+   "title": "Dual Chroma: Academy Carols",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+   "ends": null
   }
  ],
  "deals": [
@@ -137,6 +130,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
+  },
+  {
+   "title": "Disco Elysium - The Final Cut",
+   "store": "WinGameStore",
+   "sale": "8.99",
+   "normal": "39.99",
+   "savings": 78,
+   "url": "https://www.cheapshark.com/redirect?dealID=aymbLiXk9HqRzVGZS%2B2cilmOHdlPAnRyWpf6%2FrdJM%2Bg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
   },
   {
    "title": "Destiny 2: The Final Shape",
@@ -184,6 +186,15 @@
    "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
   },
   {
+   "title": "IL-2 Sturmovik: 1946",
+   "store": "WinGameStore",
+   "sale": "1.19",
+   "normal": "9.99",
+   "savings": 88,
+   "url": "https://www.cheapshark.com/redirect?dealID=aNAamitLXrQJSrXJQUA8h4gisWSJKCIiZA1uOLDXUgg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15320/0b352d1677737c25ad5754371a6052e3960b6e97/capsule_231x87.jpg?t=1773655945"
+  },
+  {
    "title": "Half-Life",
    "store": "Steam",
    "sale": "1.99",
@@ -200,6 +211,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_231x87.jpg?t=1797516394"
+  },
+  {
+   "title": "Aces and Adventures",
+   "store": "GameBillet",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
   },
   {
    "title": "Battlefield 1",
@@ -220,6 +240,24 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
   },
   {
+   "title": "Fell Seal: Arbiter's Mark",
+   "store": "WinGameStore",
+   "sale": "2.49",
+   "normal": "29.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=dbl55sw%2FjK4SaOCteKbuxKAzLAIeg8lqm1bHtbDxJZA%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/capsule_231x87.jpg?t=1789474578"
+  },
+  {
+   "title": "GUILTY GEAR Xrd -SIGN-",
+   "store": "IndieGala",
+   "sale": "2.99",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=DAqawAUoAimmqjxuB3tpxGN8HUiRSWZpfJbql%2BoxTTk%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
+  },
+  {
    "title": "Rhell: Warped Worlds and Troubled Times",
    "store": "Steam",
    "sale": "7.36",
@@ -227,6 +265,15 @@
    "savings": 79,
    "url": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3247030/da352b07c9b7aea8574e0b29a2e7099c6e48dadf/capsule_231x87.jpg?t=1784904176"
+  },
+  {
+   "title": "Alan Wake",
+   "store": "GOG",
+   "sale": "1.49",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=hpW0muntgKlM8CfUo3XCKx%2Bg8cIPNKx85X3XaS53XZU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/a0e04fbe5de4b8116dbf8102354fcf4db5503fe1/capsule_231x87.jpg?t=1769717716"
   },
   {
    "title": "BioShock",
@@ -247,6 +294,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
   },
   {
+   "title": "Destiny 2: Shadowkeep",
+   "store": "WinGameStore",
+   "sale": "1.49",
+   "normal": "24.99",
+   "savings": 94,
+   "url": "https://www.cheapshark.com/redirect?dealID=iI3ienrGIWF6Flb2NLnQyvcPItLTq4pIoUdl2jVMHok%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-shadowkeep/cover-180-1cf22f.jpg"
+  },
+  {
    "title": "Mindcop",
    "store": "Gamesplanet",
    "sale": "1.91",
@@ -254,69 +310,6 @@
    "savings": 87,
    "url": "https://www.cheapshark.com/redirect?dealID=oNO9CD%2BbeCMdJ4%2FQLeNDD%2FXBk2gVWb6dJbj3Ca21TiA%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/capsule_231x87.jpg?t=1744981735"
-  },
-  {
-   "title": "Half-Life 2",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "9.99",
-   "savings": 80,
-   "url": "https://www.cheapshark.com/redirect?dealID=Vz5eZMF1sKvs02I4cuEgrGnmM1r%2BkWHig0YMa0lJ0vM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/951c6aca52bf32d7c95e9f8b3c04fa95e9a735ea/capsule_231x87.jpg?t=1745368545"
-  },
-  {
-   "title": "Deus Ex: Mankind Divided",
-   "store": "WinGameStore",
-   "sale": "2.99",
-   "normal": "29.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=pLfGrv6mjaR7UOkc8UjfGhMrlaGLQEYkdnDUsQjhp68%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/96fc2a82c1820c77aae26304c62388841c2a93be/capsule_231x87.jpg?t=1780670420"
-  },
-  {
-   "title": "Atari 50: The Anniversary Celebration",
-   "store": "WinGameStore",
-   "sale": "2.99",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=W7k2a6ggjcftaRE9dyK1FRNqBUL27sD1HxuDBsPYhNI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1919470/a3d0ce0907a9a09d0601b1536bcb054a1f833586/capsule_231x87.jpg?t=1781273808"
-  },
-  {
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "store": "GamersGate",
-   "sale": "4.00",
-   "normal": "39.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=PVRg%2FyHCMCE6vB37NrqoNsATrSJsc6bxNRAgzv8W72E%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
-  },
-  {
-   "title": "The Next Penelope",
-   "store": "Gamesplanet",
-   "sale": "1.16",
-   "normal": "12.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=UcN3Ob27BNr%2FfGLh%2Buhd8tNyh5DW%2BrZs%2BHecbjrANQs%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332250/capsule_231x87.jpg?t=1781884634"
-  },
-  {
-   "title": "Metro 2033 Redux",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=o35o2DS12hd%2BlYrHgmxPiMry13keOtIO83Cziy6I2l8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167"
-  },
-  {
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "store": "GameBillet",
-   "sale": "2.85",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=DXR0Src5VMwu3WnG9te62i1X1bRkSxxkGdq7hHX6cRI%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
   }
  ]
 }
