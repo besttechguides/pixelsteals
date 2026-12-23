@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T08:17Z",
+ "updated": "2026-12-23T16:01Z",
  "epic": [
   {
-   "title": "Dungeon Clawler",
-   "ends": "2026-12-23T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/dungeon-clawler-e9f16f",
-   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
+   "title": "Fortune Seller",
+   "ends": "2026-12-24T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/fortune-seller-218103",
+   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 8 - Holiday Sale 2026",
-   "starts": "2026-12-23T16:00:00.000Z",
-   "ends": "2026-12-24T16:00:00.000Z"
+   "title": "Mystery Game 9 - Holiday Sale 2026",
+   "starts": "2026-12-24T16:00:00.000Z",
+   "ends": "2026-12-25T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -213,6 +213,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_231x87.jpg?t=1797516394"
   },
   {
+   "title": "Tainted Grail: Conquest",
+   "store": "GOG",
+   "sale": "1.99",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=23OA%2FiOkqSznAgI1oEl7RwgC7TARR4rRevxiXJ2Zpi8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1199030/capsule_231x87.jpg?t=1797354216"
+  },
+  {
    "title": "Aces and Adventures",
    "store": "GameBillet",
    "sale": "2.00",
@@ -301,15 +310,6 @@
    "savings": 94,
    "url": "https://www.cheapshark.com/redirect?dealID=iI3ienrGIWF6Flb2NLnQyvcPItLTq4pIoUdl2jVMHok%3D",
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-shadowkeep/cover-180-1cf22f.jpg"
-  },
-  {
-   "title": "Mindcop",
-   "store": "Gamesplanet",
-   "sale": "1.91",
-   "normal": "14.99",
-   "savings": 87,
-   "url": "https://www.cheapshark.com/redirect?dealID=oNO9CD%2BbeCMdJ4%2FQLeNDD%2FXBk2gVWb6dJbj3Ca21TiA%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517180/capsule_231x87.jpg?t=1744981735"
   }
  ]
 }
