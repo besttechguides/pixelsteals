@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:01Z",
+ "updated": "2026-12-24T08:17Z",
  "epic": [
   {
    "title": "Fortune Seller",
@@ -96,15 +96,6 @@
  ],
  "deals": [
   {
-   "title": "Waltz and Jam",
-   "store": "Steam",
-   "sale": "24.10",
-   "normal": "42.98",
-   "savings": 44,
-   "url": "https://www.cheapshark.com/redirect?dealID=hKHWcOEZrD4DLe0gVt%2Bqh0q6I8HuZXAyZJ9KXVCUOBE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/7314e7b13896ad8a13478dbb78ba5a7bb499da92/capsule_231x87.jpg?t=1796709170"
-  },
-  {
    "title": "EA SPORTS PGA TOUR",
    "store": "Epic Games Store",
    "sale": "6.99",
@@ -130,6 +121,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
+  },
+  {
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "store": "WinGameStore",
+   "sale": "2.49",
+   "normal": "39.99",
+   "savings": 94,
+   "url": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
   },
   {
    "title": "Disco Elysium - The Final Cut",
@@ -240,15 +240,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/capsule_231x87.jpg?t=1777324289"
   },
   {
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "store": "WinGameStore",
-   "sale": "3.99",
-   "normal": "39.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=n6QCiG9FKdQSNO3qxF9g2yOdez8wpOkbnc%2FhrgVXTDw%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
-  },
-  {
    "title": "Fell Seal: Arbiter's Mark",
    "store": "WinGameStore",
    "sale": "2.49",
@@ -267,13 +258,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
   },
   {
-   "title": "Rhell: Warped Worlds and Troubled Times",
-   "store": "Steam",
-   "sale": "7.36",
-   "normal": "34.98",
-   "savings": 79,
-   "url": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3247030/da352b07c9b7aea8574e0b29a2e7099c6e48dadf/capsule_231x87.jpg?t=1784904176"
+   "title": "Fell Seal: Arbiter's Mark",
+   "store": "GamersGate",
+   "sale": "3.00",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=9aBYPCujOsCvkIr24wiBamiczpBcyAAKbN5%2BrJQy814%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/capsule_231x87.jpg?t=1789474578"
   },
   {
    "title": "Alan Wake",
@@ -283,6 +274,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=hpW0muntgKlM8CfUo3XCKx%2Bg8cIPNKx85X3XaS53XZU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/a0e04fbe5de4b8116dbf8102354fcf4db5503fe1/capsule_231x87.jpg?t=1769717716"
+  },
+  {
+   "title": "Rhell: Warped Worlds and Troubled Times",
+   "store": "Steam",
+   "sale": "7.36",
+   "normal": "34.98",
+   "savings": 79,
+   "url": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3247030/da352b07c9b7aea8574e0b29a2e7099c6e48dadf/capsule_231x87.jpg?t=1784904176"
   },
   {
    "title": "BioShock",
