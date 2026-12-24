@@ -1,19 +1,14 @@
 {
- "updated": "2026-12-24T15:57Z",
+ "updated": "2026-12-24T20:38Z",
  "epic": [
   {
-   "title": "Fortune Seller",
-   "ends": "2026-12-24T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/fortune-seller-218103",
-   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
+   "title": "Sea of Stars: Sunset Edition",
+   "ends": "2026-12-25T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/sea-of-stars-sunset-edition-c9cf97",
+   "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg"
   }
  ],
  "epic_upcoming": [
-  {
-   "title": "Sea of Stars: Sunset Edition",
-   "starts": "2026-12-24T16:00:00.000Z",
-   "ends": "2026-12-25T16:00:00.000Z"
-  },
   {
    "title": "Mystery Game 10 - Holiday Sale 2026",
    "starts": "2026-12-25T16:00:00.000Z",
