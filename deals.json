@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:17Z",
+ "updated": "2026-12-24T15:57Z",
  "epic": [
   {
    "title": "Fortune Seller",
@@ -10,9 +10,14 @@
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 9 - Holiday Sale 2026",
+   "title": "Sea of Stars: Sunset Edition",
    "starts": "2026-12-24T16:00:00.000Z",
    "ends": "2026-12-25T16:00:00.000Z"
+  },
+  {
+   "title": "Mystery Game 10 - Holiday Sale 2026",
+   "starts": "2026-12-25T16:00:00.000Z",
+   "ends": "2026-12-26T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -132,6 +137,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
   },
   {
+   "title": "Aces and Adventures",
+   "store": "GameBillet",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
+  },
+  {
    "title": "Disco Elysium - The Final Cut",
    "store": "WinGameStore",
    "sale": "8.99",
@@ -222,15 +236,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1199030/capsule_231x87.jpg?t=1797354216"
   },
   {
-   "title": "Aces and Adventures",
-   "store": "GameBillet",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
-  },
-  {
    "title": "Battlefield 1",
    "store": "Steam",
    "sale": "1.99",
@@ -238,6 +243,15 @@
    "savings": 95,
    "url": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/capsule_231x87.jpg?t=1777324289"
+  },
+  {
+   "title": "Call of Juarez: Gunslinger",
+   "store": "GameBillet",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=9ZSgNa5eUmq9MiEp9i97g%2F4UqaJs6FmJykO8ksOhuc0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968"
   },
   {
    "title": "Fell Seal: Arbiter's Mark",
@@ -301,15 +315,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=HhzMJAgQYGZ%2B%2BFPpBG%2BRFcuUQZJO3KXvlnyYYGwGUfU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
-  },
-  {
-   "title": "Destiny 2: Shadowkeep",
-   "store": "WinGameStore",
-   "sale": "1.49",
-   "normal": "24.99",
-   "savings": 94,
-   "url": "https://www.cheapshark.com/redirect?dealID=iI3ienrGIWF6Flb2NLnQyvcPItLTq4pIoUdl2jVMHok%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-shadowkeep/cover-180-1cf22f.jpg"
   }
  ]
 }
