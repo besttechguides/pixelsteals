@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:16Z",
+ "updated": "2026-12-25T08:17Z",
  "epic": [
   {
    "title": "Sea of Stars: Sunset Edition",
@@ -204,6 +204,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15320/0b352d1677737c25ad5754371a6052e3960b6e97/capsule_231x87.jpg?t=1773655945"
   },
   {
+   "title": "Zombie Army 4: Dead War",
+   "store": "GamersGate",
+   "sale": "2.50",
+   "normal": "49.99",
+   "savings": 95,
+   "url": "https://www.cheapshark.com/redirect?dealID=%2B1lYrWi6PnDHiT1JAiTAvEuPgYhT0LA%2FEYnm2EAoOkQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694280/capsule_231x87.jpg?t=1786965015"
+  },
+  {
    "title": "Half-Life",
    "store": "Steam",
    "sale": "1.99",
@@ -301,15 +310,6 @@
    "savings": 80,
    "url": "https://www.cheapshark.com/redirect?dealID=skI63%2BeyPLLEkSKijXOMlOPOB%2FbImS7TMzSRfvfG%2BU8%3D",
    "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
-  },
-  {
-   "title": "Deus Ex: Human Revolution - Director's Cut",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=HhzMJAgQYGZ%2B%2BFPpBG%2BRFcuUQZJO3KXvlnyYYGwGUfU%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
   }
  ]
 }
