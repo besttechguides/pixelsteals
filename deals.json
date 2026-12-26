@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:00Z",
+ "updated": "2026-12-26T08:17Z",
  "epic": [
   {
    "title": "DEATHLOOP",
@@ -16,20 +16,6 @@
   }
  ],
  "free_other": [
-  {
-   "title": "Saga of the Moon Priestess",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
-   "ends": "2026-12-25T23:59:00Z"
-  },
-  {
-   "title": "Poubelle City",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-   "ends": "2026-12-25T23:59:00Z"
-  },
   {
    "title": "Memoria",
    "store": "GOG",
@@ -99,6 +85,20 @@
    "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
    "ends": "2027-01-01T23:59:00Z"
+  },
+  {
+   "title": "Labyrinthine Dreams",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+   "ends": "2027-01-05T23:59:00Z"
+  },
+  {
+   "title": "What Happened to Squad 7",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+   "ends": "2027-01-05T23:59:00Z"
   }
  ],
  "deals": [
@@ -148,6 +148,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
   },
   {
+   "title": "WRC Generations",
+   "store": "GreenManGaming",
+   "sale": "2.92",
+   "normal": "39.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=iPDzRwLPKYo%2F1ZLkB5LMwVxQOJs2WMiLg7cB%2B89%2B%2F%2BA%3D",
+   "img": "https://images.greenmangaming.com/bb5d2cf43c464657845dbc2823953de3/184bffff4fd340fea9657f094487de5b.jpg"
+  },
+  {
    "title": "Disco Elysium - The Final Cut",
    "store": "WinGameStore",
    "sale": "8.99",
@@ -155,6 +164,15 @@
    "savings": 78,
    "url": "https://www.cheapshark.com/redirect?dealID=aymbLiXk9HqRzVGZS%2B2cilmOHdlPAnRyWpf6%2FrdJM%2Bg%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
+  },
+  {
+   "title": "RoboCop: Rogue City",
+   "store": "GreenManGaming",
+   "sale": "2.92",
+   "normal": "39.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=4WxA2jrKKV5Kpbb0dLgNu3QexvPVti65yLZJT1FF%2F0M%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1681430/capsule_231x87.jpg?t=1778174302"
   },
   {
    "title": "Destiny 2: The Final Shape",
@@ -191,15 +209,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=xy%2FYGF6%2B2Wg2FQYy29UgPvqj1%2FMm%2BzSNfLp%2FKfeykE0%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
-  },
-  {
-   "title": "Riders Republic",
-   "store": "GreenManGaming",
-   "sale": "3.48",
-   "normal": "39.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
   },
   {
    "title": "BioShock",
@@ -308,15 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=hpW0muntgKlM8CfUo3XCKx%2Bg8cIPNKx85X3XaS53XZU%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/a0e04fbe5de4b8116dbf8102354fcf4db5503fe1/capsule_231x87.jpg?t=1769717716"
-  },
-  {
-   "title": "Rhell: Warped Worlds and Troubled Times",
-   "store": "Steam",
-   "sale": "7.36",
-   "normal": "34.98",
-   "savings": 79,
-   "url": "https://www.cheapshark.com/redirect?dealID=XeLBHQ9Wd0BtRYlHcC8Xd%2BzS%2BHHVBjBmhfOFhX3K1U0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3247030/da352b07c9b7aea8574e0b29a2e7099c6e48dadf/capsule_231x87.jpg?t=1784904176"
   }
  ]
 }
