@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:17Z",
+ "updated": "2026-12-27T15:42Z",
  "epic": [
   {
    "title": "UNBEATABLE",
@@ -10,9 +10,14 @@
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 12 - Holiday Sale 2026",
+   "title": "Monument Valley 3",
    "starts": "2026-12-27T16:00:00.000Z",
    "ends": "2026-12-28T16:00:00.000Z"
+  },
+  {
+   "title": "Mystery Game 13 - Holiday Sale 2026",
+   "starts": "2026-12-28T16:00:00.000Z",
+   "ends": "2026-12-29T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -184,15 +189,6 @@
    "img": "https://sttc.gamersgate.com/images/product/monster-hunter-world-iceborne/cover-180-ea43cb.jpg"
   },
   {
-   "title": "Riders Republic",
-   "store": "GreenManGaming",
-   "sale": "3.48",
-   "normal": "39.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
-  },
-  {
    "title": "The Holy Gosh Darn",
    "store": "GameBillet",
    "sale": "2.90",
@@ -317,6 +313,15 @@
    "savings": 83,
    "url": "https://www.cheapshark.com/redirect?dealID=et8hm7BwoAPZnyJpSAAehTMKS7M1aPlbLKSZDWmUtEo%3D",
    "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
+  },
+  {
+   "title": "IL-2 Sturmovik: 1946",
+   "store": "WinGameStore",
+   "sale": "1.19",
+   "normal": "9.99",
+   "savings": 88,
+   "url": "https://www.cheapshark.com/redirect?dealID=aNAamitLXrQJSrXJQUA8h4gisWSJKCIiZA1uOLDXUgg%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15320/0b352d1677737c25ad5754371a6052e3960b6e97/capsule_231x87.jpg?t=1773655945"
   }
  ]
 }
