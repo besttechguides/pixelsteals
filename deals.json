@@ -1,19 +1,14 @@
 {
- "updated": "2026-12-27T15:42Z",
+ "updated": "2026-12-28T08:17Z",
  "epic": [
   {
-   "title": "UNBEATABLE",
-   "ends": "2026-12-27T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/unbeatable-e0ea49",
-   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg"
+   "title": "Monument Valley 3",
+   "ends": "2026-12-28T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/monument-valley-3-e8f642",
+   "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png"
   }
  ],
  "epic_upcoming": [
-  {
-   "title": "Monument Valley 3",
-   "starts": "2026-12-27T16:00:00.000Z",
-   "ends": "2026-12-28T16:00:00.000Z"
-  },
   {
    "title": "Mystery Game 13 - Holiday Sale 2026",
    "starts": "2026-12-28T16:00:00.000Z",
@@ -108,15 +103,6 @@
  ],
  "deals": [
   {
-   "title": "UNBEATABLE",
-   "store": "Epic Games Store",
-   "sale": "0.00",
-   "normal": "27.99",
-   "savings": 100,
-   "url": "https://www.cheapshark.com/redirect?dealID=EehG58d9A6HZoUzW4rtx17jiQC%2B2YAGWdLj%2BL5Q%2BSjE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2240620/edfd3b280a3327c98115f2a2b0167ec2b5f840e7/capsule_231x87.jpg?t=1795793628"
-  },
-  {
    "title": "EA SPORTS PGA TOUR",
    "store": "Epic Games Store",
    "sale": "6.99",
@@ -133,6 +119,15 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
+  },
+  {
+   "title": "WRC 9 FIA World Rally Championship",
+   "store": "GreenManGaming",
+   "sale": "2.92",
+   "normal": "39.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
   },
   {
    "title": "Disco Elysium - The Final Cut",
@@ -162,13 +157,13 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
   },
   {
-   "title": "WRC 9 FIA World Rally Championship",
-   "store": "GreenManGaming",
-   "sale": "2.92",
+   "title": "A Plague Tale: Innocence",
+   "store": "GamersGate",
+   "sale": "4.00",
    "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=VtYMcPkv2tkX5%2FYQYz3HFlqaLDuTfibLYgc5daE45xo%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345"
   },
   {
    "title": "Shadow Tactics: Blades of the Shogun",
@@ -180,6 +175,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/capsule_231x87.jpg?t=1789475696"
   },
   {
+   "title": "Battlefleet Gothic: Armada",
+   "store": "GamersGate",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=I9QAXOWqOOQTBRnHrS3bAeXbre0f1rabGM4b%2FnEf%2FUU%3D",
+   "img": "https://sttc.gamersgate.com/images/product/battlefleet-gothic-armada/cover-180-f855d4.jpg"
+  },
+  {
    "title": "Monster Hunter World: Iceborne",
    "store": "GameBillet",
    "sale": "5.38",
@@ -187,6 +191,24 @@
    "savings": 87,
    "url": "https://www.cheapshark.com/redirect?dealID=q07SnKgDW62ok7Zxj2QKkB4Ywen0gMRGi0g6HfnWtrs%3D",
    "img": "https://sttc.gamersgate.com/images/product/monster-hunter-world-iceborne/cover-180-ea43cb.jpg"
+  },
+  {
+   "title": "Roki",
+   "store": "GamersGate",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=FwEAiiTwpVtC8zYtYCv%2Bgg3nPo9s523ah89k9EOd5mk%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/capsule_231x87.jpg?t=1728376743"
+  },
+  {
+   "title": "Riders Republic",
+   "store": "GreenManGaming",
+   "sale": "3.48",
+   "normal": "39.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
   },
   {
    "title": "The Holy Gosh Darn",
@@ -214,6 +236,15 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=EDwiDoYka7QAkmq%2Bsoi0oyHm8RsJ7Jh9GvmTWTQthRQ%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1730080/capsule_231x87.jpg?t=1724771761"
+  },
+  {
+   "title": "Tails of Iron",
+   "store": "GamersGate",
+   "sale": "3.00",
+   "normal": "24.99",
+   "savings": 88,
+   "url": "https://www.cheapshark.com/redirect?dealID=3PR%2FJSsKa2MldeRb1W8BO7b15wlRcAWJpCqwG5UFHiM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1283410/capsule_231x87.jpg?t=1737877432"
   },
   {
    "title": "WRC Generations",
@@ -261,6 +292,24 @@
    "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
   },
   {
+   "title": "Eldest Souls",
+   "store": "GamersGate",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Du6ukAIAJQErwMD%2B8uTZRzUKvJ%2BxEVZ4b8NwznEm1BQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1108590/capsule_231x87.jpg?t=1728376679"
+  },
+  {
+   "title": "Runaway: A Twist of Fate",
+   "store": "GamersGate",
+   "sale": "0.75",
+   "normal": "4.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=JmX8ahLhBIftv4bSmzcnLtm2mRrmbS80CPcE3HxPCoE%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/58560/capsule_231x87.jpg?t=1650986999"
+  },
+  {
    "title": "Resident Evil 2",
    "store": "GameBillet",
    "sale": "7.18",
@@ -268,60 +317,6 @@
    "savings": 82,
    "url": "https://www.cheapshark.com/redirect?dealID=AzmEN6DbarCkCrDOyzw0KZkZqhlzs0XBtl28ZWE8k0I%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/capsule_231x87.jpg?t=1779433152"
-  },
-  {
-   "title": "WRC 8 FIA World Rally Championship",
-   "store": "GameBillet",
-   "sale": "2.69",
-   "normal": "29.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=%2Bg7geoQ%2Bva9x8ISUzMTrOvl3BdD0rLDtHSQLcuunwV4%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004750/capsule_231x87.jpg?t=1725354099"
-  },
-  {
-   "title": "Battlefield 3",
-   "store": "Steam",
-   "sale": "1.99",
-   "normal": "39.99",
-   "savings": 95,
-   "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238820/capsule_231x87.jpg?t=1777326004"
-  },
-  {
-   "title": "Call of Juarez: Gunslinger",
-   "store": "GameBillet",
-   "sale": "1.29",
-   "normal": "14.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=9ZSgNa5eUmq9MiEp9i97g%2F4UqaJs6FmJykO8ksOhuc0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968"
-  },
-  {
-   "title": "Deus Ex: Human Revolution - Director's Cut",
-   "store": "IndieGala",
-   "sale": "1.99",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=xy%2FYGF6%2B2Wg2FQYy29UgPvqj1%2FMm%2BzSNfLp%2FKfeykE0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
-  },
-  {
-   "title": "BioShock",
-   "store": "GameBillet",
-   "sale": "3.35",
-   "normal": "19.99",
-   "savings": 83,
-   "url": "https://www.cheapshark.com/redirect?dealID=et8hm7BwoAPZnyJpSAAehTMKS7M1aPlbLKSZDWmUtEo%3D",
-   "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg"
-  },
-  {
-   "title": "IL-2 Sturmovik: 1946",
-   "store": "WinGameStore",
-   "sale": "1.19",
-   "normal": "9.99",
-   "savings": 88,
-   "url": "https://www.cheapshark.com/redirect?dealID=aNAamitLXrQJSrXJQUA8h4gisWSJKCIiZA1uOLDXUgg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/15320/0b352d1677737c25ad5754371a6052e3960b6e97/capsule_231x87.jpg?t=1773655945"
   }
  ]
 }
