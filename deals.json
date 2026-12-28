@@ -1,28 +1,21 @@
 {
- "updated": "2026-12-28T08:17Z",
+ "updated": "2026-12-28T19:27Z",
  "epic": [
   {
-   "title": "Monument Valley 3",
-   "ends": "2026-12-28T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/monument-valley-3-e8f642",
-   "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png"
+   "title": "Alien: Isolation",
+   "ends": "2026-12-29T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/alien-isolation",
+   "img": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 13 - Holiday Sale 2026",
-   "starts": "2026-12-28T16:00:00.000Z",
-   "ends": "2026-12-29T16:00:00.000Z"
+   "title": "Mystery Game 14 - Holiday Sale 2026",
+   "starts": "2026-12-29T16:00:00.000Z",
+   "ends": "2026-12-30T16:00:00.000Z"
   }
  ],
  "free_other": [
-  {
-   "title": "Memoria",
-   "store": "GOG",
-   "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-   "ends": "2026-12-28T23:59:00Z"
-  },
   {
    "title": "NIGHTBELL",
    "store": "itch.io",
@@ -99,6 +92,13 @@
    "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
    "ends": "2027-01-05T23:59:00Z"
+  },
+  {
+   "title": "Easy as Pi",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+   "ends": "2027-01-05T23:59:00Z"
   }
  ],
  "deals": [
@@ -157,6 +157,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/376300/capsule_231x87.jpg?t=1671009243"
   },
   {
+   "title": "Against the Storm",
+   "store": "Gamesplanet",
+   "sale": "5.99",
+   "normal": "29.99",
+   "savings": 80,
+   "url": "https://www.cheapshark.com/redirect?dealID=iZD5BZVMF362FdKZpLDHt7UREA1FtsLfDPX4m6RyMto%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_231x87.jpg?t=1797516394"
+  },
+  {
    "title": "A Plague Tale: Innocence",
    "store": "GamersGate",
    "sale": "4.00",
@@ -164,6 +173,24 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=VtYMcPkv2tkX5%2FYQYz3HFlqaLDuTfibLYgc5daE45xo%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345"
+  },
+  {
+   "title": "Old World",
+   "store": "Gamesplanet",
+   "sale": "3.99",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=QsCWznUmGhjiE%2FFRsaAZw17uxmVb902xFY994WN6V%2FA%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597180/283817ee3881aaf6af93ee7c08b0bc5412e3b4fa/capsule_231x87.jpg?t=1797516336"
+  },
+  {
+   "title": "Immortals Fenyx Rising",
+   "store": "Gamesplanet",
+   "sale": "3.82",
+   "normal": "39.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=zkcTWGpoaw8Uca2leCH3WAo10x0%2BL25bHL4YqxaZQlw%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/capsule_231x87.jpg?t=1778099749"
   },
   {
    "title": "Shadow Tactics: Blades of the Shogun",
@@ -182,6 +209,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=I9QAXOWqOOQTBRnHrS3bAeXbre0f1rabGM4b%2FnEf%2FUU%3D",
    "img": "https://sttc.gamersgate.com/images/product/battlefleet-gothic-armada/cover-180-f855d4.jpg"
+  },
+  {
+   "title": "Far Cry 3",
+   "store": "Gamesplanet",
+   "sale": "3.82",
+   "normal": "19.99",
+   "savings": 81,
+   "url": "https://www.cheapshark.com/redirect?dealID=Y5eFM5eMxF5OgdWDu4pXf0LZBfSz6ylpUy7cq9cMDQc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220240/ba51d74a29dc4f6167ff9410d5fe8ae42235fd68/capsule_231x87.jpg?t=1785282057"
   },
   {
    "title": "Monster Hunter World: Iceborne",
@@ -281,42 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
-  },
-  {
-   "title": "Destiny 2: The Final Shape",
-   "store": "GameBillet",
-   "sale": "1.65",
-   "normal": "49.99",
-   "savings": 97,
-   "url": "https://www.cheapshark.com/redirect?dealID=p2AOvB6%2Fr6U%2BXzz3L2Lbna4ncaHDcU9vV%2BS6gPtMHuI%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
-  },
-  {
-   "title": "Eldest Souls",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Du6ukAIAJQErwMD%2B8uTZRzUKvJ%2BxEVZ4b8NwznEm1BQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1108590/capsule_231x87.jpg?t=1728376679"
-  },
-  {
-   "title": "Runaway: A Twist of Fate",
-   "store": "GamersGate",
-   "sale": "0.75",
-   "normal": "4.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=JmX8ahLhBIftv4bSmzcnLtm2mRrmbS80CPcE3HxPCoE%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/58560/capsule_231x87.jpg?t=1650986999"
-  },
-  {
-   "title": "Resident Evil 2",
-   "store": "GameBillet",
-   "sale": "7.18",
-   "normal": "39.99",
-   "savings": 82,
-   "url": "https://www.cheapshark.com/redirect?dealID=AzmEN6DbarCkCrDOyzw0KZkZqhlzs0XBtl28ZWE8k0I%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/capsule_231x87.jpg?t=1779433152"
   }
  ]
 }
