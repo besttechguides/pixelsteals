@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:27Z",
+ "updated": "2026-12-29T08:17Z",
  "epic": [
   {
    "title": "Alien: Isolation",
@@ -121,15 +121,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
   },
   {
-   "title": "WRC 9 FIA World Rally Championship",
-   "store": "GreenManGaming",
-   "sale": "2.92",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
-  },
-  {
    "title": "Disco Elysium - The Final Cut",
    "store": "Steam",
    "sale": "3.99",
@@ -238,15 +229,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/capsule_231x87.jpg?t=1728376743"
   },
   {
-   "title": "Riders Republic",
-   "store": "GreenManGaming",
-   "sale": "3.48",
-   "normal": "39.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
-  },
-  {
    "title": "The Holy Gosh Darn",
    "store": "GameBillet",
    "sale": "2.90",
@@ -317,6 +299,24 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
+  },
+  {
+   "title": "Destiny 2: The Final Shape",
+   "store": "GameBillet",
+   "sale": "1.65",
+   "normal": "49.99",
+   "savings": 97,
+   "url": "https://www.cheapshark.com/redirect?dealID=p2AOvB6%2Fr6U%2BXzz3L2Lbna4ncaHDcU9vV%2BS6gPtMHuI%3D",
+   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
+  },
+  {
+   "title": "Eldest Souls",
+   "store": "GamersGate",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=Du6ukAIAJQErwMD%2B8uTZRzUKvJ%2BxEVZ4b8NwznEm1BQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1108590/capsule_231x87.jpg?t=1728376679"
   }
  ]
 }
