@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-29T08:17Z",
+ "updated": "2026-12-29T16:48Z",
  "epic": [
   {
-   "title": "Alien: Isolation",
-   "ends": "2026-12-29T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/alien-isolation",
-   "img": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg"
+   "title": "The Survivalists",
+   "ends": "2026-12-30T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/the-survivalists-a43bfc",
+   "img": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 14 - Holiday Sale 2026",
-   "starts": "2026-12-29T16:00:00.000Z",
-   "ends": "2026-12-30T16:00:00.000Z"
+   "title": "Mystery Game 15 - Holiday Sale 2026",
+   "starts": "2026-12-30T16:00:00.000Z",
+   "ends": "2026-12-31T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -137,6 +137,24 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
+  },
+  {
+   "title": "Riders Republic",
+   "store": "GreenManGaming",
+   "sale": "3.48",
+   "normal": "39.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
+  },
+  {
+   "title": "Stellaris",
+   "store": "GameBillet",
+   "sale": "3.56",
+   "normal": "39.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=LVO3Jl3A4m3yIS%2F0oxuuFtKeFFPkk8YUnM2jcG%2FLVys%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281990/32c71374d9617534661fbfac0ac9fa6849f62215/capsule_231x87.jpg?t=1797529649"
   },
   {
    "title": "GUILTY GEAR Xrd -SIGN-",
@@ -299,24 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
-  },
-  {
-   "title": "Destiny 2: The Final Shape",
-   "store": "GameBillet",
-   "sale": "1.65",
-   "normal": "49.99",
-   "savings": 97,
-   "url": "https://www.cheapshark.com/redirect?dealID=p2AOvB6%2Fr6U%2BXzz3L2Lbna4ncaHDcU9vV%2BS6gPtMHuI%3D",
-   "img": "https://sttc.gamersgate.com/images/product/destiny-2-the-final-shape/cover-180-cccf3a.jpg"
-  },
-  {
-   "title": "Eldest Souls",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=Du6ukAIAJQErwMD%2B8uTZRzUKvJ%2BxEVZ4b8NwznEm1BQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1108590/capsule_231x87.jpg?t=1728376679"
   }
  ]
 }
