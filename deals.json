@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:48Z",
+ "updated": "2026-12-30T08:17Z",
  "epic": [
   {
    "title": "The Survivalists",
@@ -112,6 +112,24 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
   },
   {
+   "title": "Crayon Physics Deluxe",
+   "store": "GamersGate",
+   "sale": "1.79",
+   "normal": "17.95",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=bfkiWjo5eqddpJsHLD3sNDKNgobMHXjJ4Fm9%2FutxFz8%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/capsule_231x87.jpg?t=1667476228"
+  },
+  {
+   "title": "Fury Unleashed",
+   "store": "GamersGate",
+   "sale": "2.00",
+   "normal": "19.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=xYXzE9xWvtjsveAiddENFZB1wI3EgnbyNieGSIU13so%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/465200/capsule_231x87.jpg?t=1773911906"
+  },
+  {
    "title": "Aces and Adventures",
    "store": "GameBillet",
    "sale": "1.44",
@@ -137,15 +155,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=ZLniwdY%2BXppO6gBCgyKEBZHHPbgDOGqeHSSJOzYSTbo%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/capsule_231x87.jpg?t=1779722099"
-  },
-  {
-   "title": "Riders Republic",
-   "store": "GreenManGaming",
-   "sale": "3.48",
-   "normal": "39.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
   },
   {
    "title": "Stellaris",
@@ -182,6 +191,24 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=VtYMcPkv2tkX5%2FYQYz3HFlqaLDuTfibLYgc5daE45xo%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345"
+  },
+  {
+   "title": "Lumote: The Mastermote Chronicles",
+   "store": "GamersGate",
+   "sale": "3.00",
+   "normal": "19.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=nk%2BAGnSO86GJbW8y2jhS%2Bo6G3yVw2XIN%2BDsSq6Hu5ms%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/791240/capsule_231x87.jpg?t=1747925567"
+  },
+  {
+   "title": "GRIP: Combat Racing",
+   "store": "GamersGate",
+   "sale": "3.00",
+   "normal": "29.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=s0AsH%2BtGUTLMfeBu4Fdkft6o5D%2F%2BWZ83A8cWmU3KGXQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396900/f97cd8328e18c244922d9b7c65458aaac4b716f4/capsule_231x87_alt_assets_4.jpg?t=1797508971"
   },
   {
    "title": "Old World",
@@ -274,6 +301,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1730080/capsule_231x87.jpg?t=1724771761"
   },
   {
+   "title": "Starpoint Gemini 2",
+   "store": "GamersGate",
+   "sale": "3.50",
+   "normal": "34.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=GMvhibtZSDzSkkIxmbqKzpl0CPpSpA6KF2VGFKq1sDM%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236150/capsule_231x87.jpg?t=1732638762"
+  },
+  {
    "title": "Tails of Iron",
    "store": "GamersGate",
    "sale": "3.00",
@@ -281,42 +317,6 @@
    "savings": 88,
    "url": "https://www.cheapshark.com/redirect?dealID=3PR%2FJSsKa2MldeRb1W8BO7b15wlRcAWJpCqwG5UFHiM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1283410/capsule_231x87.jpg?t=1737877432"
-  },
-  {
-   "title": "WRC Generations",
-   "store": "GreenManGaming",
-   "sale": "2.92",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=iPDzRwLPKYo%2F1ZLkB5LMwVxQOJs2WMiLg7cB%2B89%2B%2F%2BA%3D",
-   "img": "https://images.greenmangaming.com/bb5d2cf43c464657845dbc2823953de3/184bffff4fd340fea9657f094487de5b.jpg"
-  },
-  {
-   "title": "Disco Elysium - The Final Cut",
-   "store": "WinGameStore",
-   "sale": "8.99",
-   "normal": "39.99",
-   "savings": 78,
-   "url": "https://www.cheapshark.com/redirect?dealID=aymbLiXk9HqRzVGZS%2B2cilmOHdlPAnRyWpf6%2FrdJM%2Bg%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406"
-  },
-  {
-   "title": "RoboCop: Rogue City",
-   "store": "GreenManGaming",
-   "sale": "2.92",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=4WxA2jrKKV5Kpbb0dLgNu3QexvPVti65yLZJT1FF%2F0M%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1681430/capsule_231x87.jpg?t=1778174302"
-  },
-  {
-   "title": "Divinity: Original Sin - Enhanced Edition",
-   "store": "Steam",
-   "sale": "3.99",
-   "normal": "39.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/capsule_231x87.jpg?t=1765505119"
   }
  ]
 }
