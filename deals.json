@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T08:17Z",
+ "updated": "2026-12-30T16:36Z",
  "epic": [
   {
-   "title": "The Survivalists",
-   "ends": "2026-12-30T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/the-survivalists-a43bfc",
-   "img": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png"
+   "title": "Another Crab's Treasure",
+   "ends": "2026-12-31T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/another-crabs-treasure-643c46",
+   "img": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
   }
  ],
  "epic_upcoming": [
   {
-   "title": "Mystery Game 15 - Holiday Sale 2026",
-   "starts": "2026-12-30T16:00:00.000Z",
-   "ends": "2026-12-31T16:00:00.000Z"
+   "title": "Mystery Game 16 - Holiday Sale 2026",
+   "starts": "2026-12-31T16:00:00.000Z",
+   "ends": "2027-01-07T16:00:00.000Z"
   }
  ],
  "free_other": [
@@ -80,6 +80,13 @@
    "ends": "2027-01-01T23:59:00Z"
   },
   {
+   "title": "Anna's Quest",
+   "store": "GOG",
+   "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+   "ends": "2027-01-02T23:59:00Z"
+  },
+  {
    "title": "Labyrinthine Dreams",
    "store": "itch.io",
    "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
@@ -91,13 +98,6 @@
    "store": "itch.io",
    "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
-   "ends": "2027-01-05T23:59:00Z"
-  },
-  {
-   "title": "Easy as Pi",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
    "ends": "2027-01-05T23:59:00Z"
   }
  ],
@@ -137,6 +137,15 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=yXWoPbOU0lIAUrHfByAcNgDjUGy3oCM%2FKu0M%2BtHgbTM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
+  },
+  {
+   "title": "Riders Republic",
+   "store": "GreenManGaming",
+   "sale": "3.48",
+   "normal": "39.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
   },
   {
    "title": "Disco Elysium - The Final Cut",
@@ -308,15 +317,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=GMvhibtZSDzSkkIxmbqKzpl0CPpSpA6KF2VGFKq1sDM%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236150/capsule_231x87.jpg?t=1732638762"
-  },
-  {
-   "title": "Tails of Iron",
-   "store": "GamersGate",
-   "sale": "3.00",
-   "normal": "24.99",
-   "savings": 88,
-   "url": "https://www.cheapshark.com/redirect?dealID=3PR%2FJSsKa2MldeRb1W8BO7b15wlRcAWJpCqwG5UFHiM%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1283410/capsule_231x87.jpg?t=1737877432"
   }
  ]
 }
