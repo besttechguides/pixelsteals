@@ -1,20 +1,14 @@
 {
- "updated": "2026-12-31T08:17Z",
+ "updated": "2026-12-31T16:48Z",
  "epic": [
   {
-   "title": "Another Crab's Treasure",
-   "ends": "2026-12-31T16:00:00.000Z",
-   "url": "https://store.epicgames.com/en-GB/p/another-crabs-treasure-643c46",
-   "img": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
+   "title": "PAYDAY 3",
+   "ends": "2027-01-07T16:00:00.000Z",
+   "url": "https://store.epicgames.com/en-GB/p/payday-3",
+   "img": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg"
   }
  ],
- "epic_upcoming": [
-  {
-   "title": "Mystery Game 16 - Holiday Sale 2026",
-   "starts": "2026-12-31T16:00:00.000Z",
-   "ends": "2027-01-07T16:00:00.000Z"
-  }
- ],
+ "epic_upcoming": [],
  "free_other": [
   {
    "title": "NIGHTBELL",
@@ -121,15 +115,6 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
   },
   {
-   "title": "WRC 9 FIA World Rally Championship",
-   "store": "GreenManGaming",
-   "sale": "2.92",
-   "normal": "39.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
-  },
-  {
    "title": "Crayon Physics Deluxe",
    "store": "GamersGate",
    "sale": "1.79",
@@ -137,6 +122,15 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=bfkiWjo5eqddpJsHLD3sNDKNgobMHXjJ4Fm9%2FutxFz8%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/capsule_231x87.jpg?t=1667476228"
+  },
+  {
+   "title": "Chariot",
+   "store": "GamersGate",
+   "sale": "1.50",
+   "normal": "14.99",
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=xxFv69wZUviUafEsMrOGskJTEfag4%2Fd%2FDHN%2FLYQU614%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319450/capsule_231x87.jpg?t=1616687689"
   },
   {
    "title": "Fury Unleashed",
@@ -235,7 +229,7 @@
    "normal": "29.99",
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=s0AsH%2BtGUTLMfeBu4Fdkft6o5D%2F%2BWZ83A8cWmU3KGXQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396900/f97cd8328e18c244922d9b7c65458aaac4b716f4/capsule_231x87_alt_assets_4.jpg?t=1797508971"
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396900/capsule_231x87.jpg?t=1797508971"
   },
   {
    "title": "Old World",
