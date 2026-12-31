@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:48Z",
+ "updated": "2026-12-31T21:23Z",
  "epic": [
   {
    "title": "PAYDAY 3",
@@ -97,15 +97,6 @@
  ],
  "deals": [
   {
-   "title": "Another Crabs Treasure",
-   "store": "Epic Games Store",
-   "sale": "0.00",
-   "normal": "29.99",
-   "savings": 100,
-   "url": "https://www.cheapshark.com/redirect?dealID=RnwCH87dyfQEmgqtS5qhlBzmvmwMQl6pLBl3fZ4isC8%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/capsule_231x87.jpg?t=1785949147"
-  },
-  {
    "title": "EA SPORTS PGA TOUR",
    "store": "Epic Games Store",
    "sale": "6.99",
@@ -115,6 +106,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
   },
   {
+   "title": "WRC 9 FIA World Rally Championship",
+   "store": "GreenManGaming",
+   "sale": "2.92",
+   "normal": "39.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
+  },
+  {
    "title": "Crayon Physics Deluxe",
    "store": "GamersGate",
    "sale": "1.79",
@@ -122,15 +122,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=bfkiWjo5eqddpJsHLD3sNDKNgobMHXjJ4Fm9%2FutxFz8%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/26900/capsule_231x87.jpg?t=1667476228"
-  },
-  {
-   "title": "Chariot",
-   "store": "GamersGate",
-   "sale": "1.50",
-   "normal": "14.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=xxFv69wZUviUafEsMrOGskJTEfag4%2Fd%2FDHN%2FLYQU614%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/319450/capsule_231x87.jpg?t=1616687689"
   },
   {
    "title": "Fury Unleashed",
@@ -311,6 +302,15 @@
    "savings": 87,
    "url": "https://www.cheapshark.com/redirect?dealID=iaj7CkaTbgh6LyR2DEMrjGLEfT73QIx5wkWB6dNYcZ8%3D",
    "img": "https://sttc.gamersgate.com/images/product/monster-hunter-rise-sunbreak/cover-180-1f6a09.jpg"
+  },
+  {
+   "title": "Beyond the Long Night",
+   "store": "GameBillet",
+   "sale": "1.29",
+   "normal": "17.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=EDwiDoYka7QAkmq%2Bsoi0oyHm8RsJ7Jh9GvmTWTQthRQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1730080/capsule_231x87.jpg?t=1724771761"
   }
  ]
 }
