@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:51Z",
+ "updated": "2027-01-01T08:17Z",
  "epic": [
   {
    "title": "PAYDAY 3",
@@ -10,34 +10,6 @@
  ],
  "epic_upcoming": [],
  "free_other": [
-  {
-   "title": "NIGHTBELL",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
-   "ends": "2026-12-31T23:59:00Z"
-  },
-  {
-   "title": "Dire Echo",
-   "store": "itchio",
-   "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
-   "ends": "2026-12-31T23:59:00Z"
-  },
-  {
-   "title": "Rulebound",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-   "ends": "2026-12-31T23:59:00Z"
-  },
-  {
-   "title": "Madness Inside",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
-   "ends": "2026-12-31T23:59:59Z"
-  },
   {
    "title": "Hotdog Killer",
    "store": "itch.io",
@@ -93,6 +65,34 @@
    "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
    "img": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
    "ends": "2027-01-05T23:59:00Z"
+  },
+  {
+   "title": "Easy as Pi",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+   "ends": "2027-01-05T23:59:00Z"
+  },
+  {
+   "title": "Maze Burrow",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+   "ends": "2027-01-05T23:59:00Z"
+  },
+  {
+   "title": "Assassin at Crimson Keep",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+   "img": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
+   "ends": "2027-01-05T23:59:59Z"
+  },
+  {
+   "title": "Will Glow the Wisp",
+   "store": "itchio",
+   "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+   "img": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+   "ends": "2027-01-05T23:59:59Z"
   }
  ],
  "deals": [
@@ -113,6 +113,33 @@
    "savings": 93,
    "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
+  },
+  {
+   "title": "Tales of Zestiria",
+   "store": "GameBillet",
+   "sale": "4.00",
+   "normal": "49.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=sEwOgCIIaZ6%2BS3F%2FM58j6sjE4tJkZkG1m%2F0c2oaonzc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/351970/capsule_231x87.jpg?t=1718967588"
+  },
+  {
+   "title": "Digimon Survive",
+   "store": "GameBillet",
+   "sale": "7.15",
+   "normal": "59.99",
+   "savings": 88,
+   "url": "https://www.cheapshark.com/redirect?dealID=dcQRnaysi%2BMNDZ0aG8ZfwXugG3zgn0M5fh%2BHWMpyYls%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/871980/capsule_231x87.jpg?t=1792446567"
+  },
+  {
+   "title": "GOD EATER 2 Rage Burst",
+   "store": "GameBillet",
+   "sale": "4.00",
+   "normal": "49.99",
+   "savings": 92,
+   "url": "https://www.cheapshark.com/redirect?dealID=oIgIEbC9hV2lu854d%2F%2BagZtfjzsx%2BLUU10BkafJn8sU%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438490/capsule_231x87.jpg?t=1781646071"
   },
   {
    "title": "Crayon Physics Deluxe",
@@ -142,13 +169,22 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791"
   },
   {
-   "title": "Riders Republic",
-   "store": "GreenManGaming",
-   "sale": "3.48",
+   "title": "Captain Tsubasa: Rise of New Champions",
+   "store": "GameBillet",
+   "sale": "4.00",
    "normal": "39.99",
-   "savings": 91,
-   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
+   "savings": 90,
+   "url": "https://www.cheapshark.com/redirect?dealID=TbEAtI2w%2BRxHkELjAVGx2trtUzz%2BsncEk4BAooJKSCI%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1163550/capsule_231x87.jpg?t=1718965999"
+  },
+  {
+   "title": "SCARLET NEXUS",
+   "store": "GameBillet",
+   "sale": "6.70",
+   "normal": "59.99",
+   "savings": 89,
+   "url": "https://www.cheapshark.com/redirect?dealID=psihSu7xzXwAnpTOl8dC5UInp0Kg3Kxmh334Via%2Fwbk%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/775500/capsule_231x87.jpg?t=1703662938"
   },
   {
    "title": "Disco Elysium - The Final Cut",
@@ -196,6 +232,15 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/5fb8a36f5913c8c179d1344d205d3319dc08e9d2/capsule_231x87.jpg?t=1797516394"
   },
   {
+   "title": "Tales of Vesperia: Definitive Edition",
+   "store": "GameBillet",
+   "sale": "6.70",
+   "normal": "44.99",
+   "savings": 85,
+   "url": "https://www.cheapshark.com/redirect?dealID=MnPc0Jmc%2FO%2FTrMorltvnXUrTvIr6RV%2BakhV%2F7raZffQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/738540/capsule_231x87.jpg?t=1701311642"
+  },
+  {
    "title": "A Plague Tale: Innocence",
    "store": "GamersGate",
    "sale": "4.00",
@@ -212,6 +257,15 @@
    "savings": 85,
    "url": "https://www.cheapshark.com/redirect?dealID=nk%2BAGnSO86GJbW8y2jhS%2Bo6G3yVw2XIN%2BDsSq6Hu5ms%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/791240/capsule_231x87.jpg?t=1747925567"
+  },
+  {
+   "title": "Far Away",
+   "store": "Steam",
+   "sale": "5.84",
+   "normal": "12.99",
+   "savings": 55,
+   "url": "https://www.cheapshark.com/redirect?dealID=fg%2BKsvFGwegJkbrd6o7k67FLdzFUDZpnexNKkUoLpE0%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250760/capsule_231x87.jpg?t=1772681524"
   },
   {
    "title": "GRIP: Combat Racing",
@@ -257,60 +311,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=I9QAXOWqOOQTBRnHrS3bAeXbre0f1rabGM4b%2FnEf%2FUU%3D",
    "img": "https://sttc.gamersgate.com/images/product/battlefleet-gothic-armada/cover-180-f855d4.jpg"
-  },
-  {
-   "title": "Far Cry 3",
-   "store": "Gamesplanet",
-   "sale": "3.82",
-   "normal": "19.99",
-   "savings": 81,
-   "url": "https://www.cheapshark.com/redirect?dealID=Y5eFM5eMxF5OgdWDu4pXf0LZBfSz6ylpUy7cq9cMDQc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220240/ba51d74a29dc4f6167ff9410d5fe8ae42235fd68/capsule_231x87.jpg?t=1785282057"
-  },
-  {
-   "title": "Monster Hunter World: Iceborne",
-   "store": "GameBillet",
-   "sale": "5.38",
-   "normal": "39.99",
-   "savings": 87,
-   "url": "https://www.cheapshark.com/redirect?dealID=q07SnKgDW62ok7Zxj2QKkB4Ywen0gMRGi0g6HfnWtrs%3D",
-   "img": "https://sttc.gamersgate.com/images/product/monster-hunter-world-iceborne/cover-180-ea43cb.jpg"
-  },
-  {
-   "title": "Roki",
-   "store": "GamersGate",
-   "sale": "2.00",
-   "normal": "19.99",
-   "savings": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=FwEAiiTwpVtC8zYtYCv%2Bgg3nPo9s523ah89k9EOd5mk%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/capsule_231x87.jpg?t=1728376743"
-  },
-  {
-   "title": "The Holy Gosh Darn",
-   "store": "GameBillet",
-   "sale": "2.90",
-   "normal": "19.99",
-   "savings": 85,
-   "url": "https://www.cheapshark.com/redirect?dealID=pAfqTQTgW4JQm9pqTpHAKz1rBq2EEX15RRdPEOdaDt0%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466230/4ae8a46457c355cd85a58eb1346cd67c6e8538e8/capsule_231x87.jpg?t=1747993448"
-  },
-  {
-   "title": "MONSTER HUNTER RISE: Sunbreak",
-   "store": "GameBillet",
-   "sale": "5.38",
-   "normal": "39.99",
-   "savings": 87,
-   "url": "https://www.cheapshark.com/redirect?dealID=iaj7CkaTbgh6LyR2DEMrjGLEfT73QIx5wkWB6dNYcZ8%3D",
-   "img": "https://sttc.gamersgate.com/images/product/monster-hunter-rise-sunbreak/cover-180-1f6a09.jpg"
-  },
-  {
-   "title": "Beyond the Long Night",
-   "store": "GameBillet",
-   "sale": "1.29",
-   "normal": "17.99",
-   "savings": 93,
-   "url": "https://www.cheapshark.com/redirect?dealID=EDwiDoYka7QAkmq%2Bsoi0oyHm8RsJ7Jh9GvmTWTQthRQ%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1730080/capsule_231x87.jpg?t=1724771761"
   }
  ]
 }
