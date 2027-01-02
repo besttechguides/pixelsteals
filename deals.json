@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:56Z",
+ "updated": "2027-01-02T08:17Z",
  "epic": [
   {
    "title": "PAYDAY 3",
@@ -10,41 +10,6 @@
  ],
  "epic_upcoming": [],
  "free_other": [
-  {
-   "title": "Hotdog Killer",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-   "ends": "2027-01-01T23:59:00Z"
-  },
-  {
-   "title": "Liminal Lane",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-   "ends": "2027-01-01T23:59:00Z"
-  },
-  {
-   "title": "Liminal Space Holiday",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-   "ends": "2027-01-01T23:59:00Z"
-  },
-  {
-   "title": "The Lost Painter",
-   "store": "itchio",
-   "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-   "ends": "2027-01-01T23:59:00Z"
-  },
-  {
-   "title": "Sleep Demon",
-   "store": "Itchio",
-   "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-   "img": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
-   "ends": "2027-01-01T23:59:00Z"
-  },
   {
    "title": "Anna's Quest",
    "store": "GOG",
@@ -93,6 +58,41 @@
    "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
    "img": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
    "ends": "2027-01-05T23:59:59Z"
+  },
+  {
+   "title": "Madness Inside",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+   "ends": "2027-12-31T23:59:59Z"
+  },
+  {
+   "title": "Exit Limbo: Opening",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+   "img": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
+   "ends": null
+  },
+  {
+   "title": "Mysterious House",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+   "ends": null
+  },
+  {
+   "title": "My Darkest Witch",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+   "ends": null
+  },
+  {
+   "title": "ANCIENT EVIL",
+   "store": "IndieGala",
+   "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+   "img": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+   "ends": null
   }
  ],
  "deals": [
@@ -104,6 +104,24 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=d%2F76kKc8wzdFvnXE2GTj0ruDps28NPqKIfIvQ4AjZ8c%3D",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677350/capsule_231x87.jpg?t=1777395708"
+  },
+  {
+   "title": "WRC 9 FIA World Rally Championship",
+   "store": "GreenManGaming",
+   "sale": "2.92",
+   "normal": "39.99",
+   "savings": 93,
+   "url": "https://www.cheapshark.com/redirect?dealID=8v8uFHQN%2F%2FkcQm10RNaXmzbChIN%2Fl%2BS0d7UTWpH%2BZqQ%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407"
+  },
+  {
+   "title": "Riders Republic",
+   "store": "GreenManGaming",
+   "sale": "3.48",
+   "normal": "39.99",
+   "savings": 91,
+   "url": "https://www.cheapshark.com/redirect?dealID=eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_7.jpg?t=1796892686"
   },
   {
    "title": "Tales of Zestiria",
@@ -293,24 +311,6 @@
    "savings": 90,
    "url": "https://www.cheapshark.com/redirect?dealID=I9QAXOWqOOQTBRnHrS3bAeXbre0f1rabGM4b%2FnEf%2FUU%3D",
    "img": "https://sttc.gamersgate.com/images/product/battlefleet-gothic-armada/cover-180-f855d4.jpg"
-  },
-  {
-   "title": "Far Cry 3",
-   "store": "Gamesplanet",
-   "sale": "3.82",
-   "normal": "19.99",
-   "savings": 81,
-   "url": "https://www.cheapshark.com/redirect?dealID=Y5eFM5eMxF5OgdWDu4pXf0LZBfSz6ylpUy7cq9cMDQc%3D",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220240/ba51d74a29dc4f6167ff9410d5fe8ae42235fd68/capsule_231x87.jpg?t=1785282057"
-  },
-  {
-   "title": "Monster Hunter World: Iceborne",
-   "store": "GameBillet",
-   "sale": "5.38",
-   "normal": "39.99",
-   "savings": 87,
-   "url": "https://www.cheapshark.com/redirect?dealID=q07SnKgDW62ok7Zxj2QKkB4Ywen0gMRGi0g6HfnWtrs%3D",
-   "img": "https://sttc.gamersgate.com/images/product/monster-hunter-world-iceborne/cover-180-ea43cb.jpg"
   }
  ]
 }
